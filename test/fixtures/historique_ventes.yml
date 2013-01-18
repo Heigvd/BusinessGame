@@ -1,0 +1,13 @@
+# Read about fixtures at http://ar.rubyonrails.org/classes/Fixtures.html
+
+one:
+  delai_de_livraison: 1
+  delai_de_paiement: 1
+  quantite: 1
+  prix_par_mille: 1
+
+two:
+  delai_de_livraison: 1
+  delai_de_paiement: 1
+  quantite: 1
+  prix_par_mille: 1

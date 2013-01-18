@@ -1,0 +1,1585 @@
+/* corps du document */
+body {
+    background-color: #E0E0E0;
+    font-family: Arial, Verdana;
+    color: #483e61;
+}
+/* div formant les pages */
+.div_body {
+    width: 810px;
+    height: 610px;
+    position: absolute;
+    top: 10px;
+    left: 50%;
+    margin-left: -405px;
+    background-color: white;
+}
+/* div servant à ombrer */
+.div_ombre_gauche {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0px;
+    left: 50%;
+    margin-left: -405px;
+    background-position: top left;
+    background-image: url("../images/css/ombre_gauche.gif");
+    background-repeat: repeat-y;
+}
+.div_ombre_droite {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0px;
+    left: 50%;
+    margin-left: -405px;
+    background-position: top right;
+    background-image: url("../images/css/ombre_droite.gif");
+    background-repeat: repeat-y;
+}
+.div_ombre_haut {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0%;
+    left: 0%;
+    background-position: top left;
+    background-image: url("../images/css/ombre_haut.gif");
+    background-repeat: repeat-x;
+}
+.div_ombre_bas {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0%;
+    left: 0%;
+    background-position: bottom left;
+    background-image: url("../images/css/ombre_bas.gif");
+    background-repeat: repeat-x;
+}
+/* les 4 div suivantes servent pour les coins à ombrer en 3/4 cercle */
+.div_coin_haut_gauche {
+    width: 5px;
+    height: 5px;
+    position: absolute;
+    top: 0%;
+    left: 0%;
+    background-image: url("../images/css/bordure_haut_gauche.gif");
+}
+.div_coin_haut_droite {
+    width: 5px;
+    height: 5px;
+    position: absolute;
+    top: 0%;
+    left: 805px;
+    background-image: url("../images/css/bordure_haut_droite.gif");
+}
+.div_coin_bas_gauche {
+    width: 5px;
+    height: 5px;
+    position: absolute;
+    top: 605px;
+    left: 0%;
+    background-image: url("../images/css/bordure_bas_gauche.gif");
+}
+.div_coin_bas_droite {
+    width: 5px;
+    height: 5px;
+    position: absolute;
+    top: 605px;
+    left: 805px;
+    background-image: url("../images/css/bordure_bas_droite.gif");
+}
+/* la div du menu, divisé div_lien_menu et div_titre_menu */
+.div_menu {
+    width: 800px;
+    height: 100px;
+    position: absolute;
+    top: 5px;
+    left: 50%;
+    margin-left: -400px;
+}
+.div_lien_menu {
+    width: 100%;
+    height: 50px;
+    background-color: #333333;
+}
+.div_titre_menu_scenario {
+    width: 100%;
+    height: 50px;
+    top: 50px;
+    position: absolute;
+    background-color: #a3beca;
+}
+.div_titre_menu_partie {
+    width: 100%;
+    height: 50px;
+    top: 50px;
+    position: absolute;
+    background-color: #d7c37d;
+}
+/* l'ombre en dessous de div_titre_menu */
+.div_titre_menu_ombre_bas {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0%;
+    left: 0%;
+    background-position: bottom left;
+    background-image: url("../images/css/ombre_bas_menu_lien.gif");
+    background-repeat: repeat-x;
+}
+/* la page de log du logiciel */
+.span_index_libre {
+    left: 5px;
+    position: absolute;
+}
+/* les liens de div_lien_menu */
+#div_lien_menu_lien {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 10px;
+    left: 10px;
+}
+#div_titre_menu_titre {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0px;
+    left: 8px;
+}
+/* la div du menu d'action commerciale, divisé div_lien_menu et div_titre_menu */
+.div_menu_ac {
+    width: 800px;
+    height: 120px;
+    position: absolute;
+    top: 5px;
+    left: 50%;
+    margin-left: -400px;
+}
+.div_menu_ac .div_lien_menu_ac {
+    width: 100%;
+    height: 75px;
+    background-color: #333333;
+}
+.div_menu_ac .div_lien_menu_ac #div_lien_menu_lien {
+    position: absolute;
+    top: 10px;
+    left: 25px;
+    color: white;
+}
+.div_menu_ac .div_lien_menu_ac #div_lien_menu_lien h1 {
+    color: white;
+}
+.div_menu_ac .div_lien_menu_ac .div_eventuel_equipe {
+    position: absolute;
+    top: 15px;
+    left: 680px;
+    color: white;
+}
+.div_menu_ac .div_lien_menu_ac .div_eventuel_equipe .div_eventuel_equipe_rouge {
+    position: absolute;
+    top: 25px;
+    left: 5px;
+    width: 110px;
+    height: 10px;
+    background-color: red;
+}
+.div_menu_ac .div_lien_menu_ac .div_eventuel_equipe .div_eventuel_equipe_jaune {
+    position: absolute;
+    top: 25px;
+    left: 5px;
+    width: 110px;
+    height: 10px;
+    background-color: yellow;
+}
+.div_menu_ac .div_lien_menu_ac .div_eventuel_equipe .div_eventuel_equipe_bleu {
+    position: absolute;
+    top: 25px;
+    left: 5px;
+    width: 110px;
+    height: 10px;
+    background-color: blue;
+}
+.div_menu_ac .div_lien_menu_ac .div_eventuel_equipe .div_eventuel_equipe_noir {
+    position: absolute;
+    top: 25px;
+    left: 5px;
+    width: 110px;
+    height: 10px;
+    background-color: black;
+}
+.div_menu_ac .div_titre_menu_ac {
+    width: 100%;
+    height: 45px;
+    top: 75px;
+    position: absolute;
+    background-color: #a3beca;
+}
+.div_menu_ac .div_titre_menu_ac #div_titre_menu_titre {
+    position: absolute;
+    top: 10px;
+    left: 20px;
+}
+.div_menu_ac .div_titre_menu_ac .div_titre_menu_lien_animateur {
+    position: absolute;
+    top: 10px;
+    left: 740px;
+}
+.div_contenu_ac {
+    width: 800px;
+    height: 480px;
+    position: absolute;
+    top: 120px;
+    left: 50%;
+    margin-left: -400px;
+    background-color: white;
+    /* cette propriété ajoute une barre de défilement et empêche le débordement */
+    overflow: auto;
+}
+/* cette div gère le menu secondaire de la gestion de scénario */
+.div_menu_gestion_scenario {
+    width: 200px;
+    height: 490px;
+    top: 5px;
+    left: 5px;
+    position: absolute;
+}
+.div_menu_gestion_scenario .span_element_liste {
+    font-size: 10pt;
+    margin: 5px;
+}
+.div_menu_gestion_scenario_general {
+    width: 200px;
+    height: 25px;
+    top: 0px;
+    left: 0px;
+    position: absolute;
+}
+.div_menu_gestion_scenario h3 {
+    color: #483e61;
+}
+.div_menu_gestion_scenario .cliquable {
+    /* color: white; */
+    text-decoration: underline;
+    cursor: pointer;
+}
+.div_menu_gestion_scenario_general h3 a {
+    /* color: white; */
+    margin-top: 0px;
+}
+.div_menu_gestion_scenario a {
+    color: #483e61;
+}
+.div_menu_gestion_scenario_fond {
+    width: 100%;
+    height: 486px;
+    top: 0px;
+    left: 0px;
+    position: absolute;
+    background-color: #a3beca;
+    border-width: 1px;
+    border-style: solid;
+    border-color: white;
+}
+.div_menu_gestion_scenario_hr {
+    width: 100%;
+    top: 365px;
+    left: 0px;
+    position: absolute;
+}
+.div_menu_gestion_scenario_marche {
+    width: 100%;
+    height: 460px;
+    top: 30px;
+    left: 0px;
+    position: absolute;
+    /* cette propriété ajoute une barre de défilement et empêche le débordement */
+    overflow: auto;
+}
+.div_menu_gestion_scenario_qualite_concurrence {
+    width: 100%;
+    height: 460px;
+    top: 30px;
+    left: 0px;
+    position: absolute;
+    /* cette propriété ajoute une barre de défilement et empêche le débordement */
+    overflow: auto;
+    display: none;
+}
+.div_menu_gestion_scenario_action_evenement {
+    width: 100%;
+    height: 460px;
+    top: 30px;
+    left: 0px;
+    position: absolute;
+    /* cette propriété ajoute une barre de défilement et empêche le débordement */
+    overflow: auto;
+    display: none;
+}
+.div_menu_gestion_scenario_marche h4, .div_menu_gestion_scenario_qualite_concurrence h4, .div_menu_gestion_scenario_action_evenement h4 {
+    margin-top: 5px;
+}
+/* à l'intérieur de cette div se trouve le contenu des pages */
+.div_contenu {
+    width: 800px;
+    height: 500px;
+    position: absolute;
+    top: 105px;
+    left: 50%;
+    margin-left: -400px;
+    background-color: white;
+    /* cette propriété ajoute une barre de défilement et empêche le débordement */
+    overflow: auto;
+}
+/* à l'intérieur de cette div se trouve le contenu de la gestion de scénario */
+#div_contenu_gestion_scenario {
+    width: 570px;
+    height: 490px;
+    position: absolute;
+    top: 6px;
+    left: 210px;
+    background-color: white;
+    /* cette propriété ajoute une barre de défilement et empêche le débordement */
+    overflow: auto;
+}
+.div_gestion_scenario {
+    width: 300px;
+    height: 300px;
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    background-color: #d2dce4;
+}
+.div_gestion_scenario .div_liste {
+    margin: 5px;
+}
+.div_gestion_scenario .div_liste .div_element_liste .span_element_liste_droite {
+    position: relative;
+    left: 20px;
+}
+.div_gestion_scenario .div_liste .div_element_parametre {
+    position: relative;
+    top: 20px;
+}
+.div_gestion_scenario .div_liste .div_element_update {
+    position: absolute;
+    top: 220px;
+    left: 250px;
+}
+/* page/vue édition des paramètres et des sensibilités */
+.div_edition_parametre, .div_edition_sensibilite {
+    width: 400px;
+    height: 489px;
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    background-color: #d2dce4;
+}
+.div_edition_parametre .div_submit, .div_edition_sensibilite .div_submit {
+    position: absolute;
+    left: 275px;
+}
+.div_edition_parametre .div_submit_2 {
+    position: absolute;
+    left: 360px;
+}
+.table_edition_parametre {
+    font-size: 10pt;
+}
+/* à l'intérieur de cette div se trouve le contenu de la gestion de partie */
+#div_contenu_gestion_partie {
+    width: 585px;
+    height: 490px;
+    position: absolute;
+    top: 6px;
+    left: 210px;
+    background-color: white;
+    /* cette propriété ajoute une barre de défilement et empêche le débordement */
+    overflow: auto;
+}
+.div_menu_gestion_partie {
+    width: 200px;
+    height: 490px;
+    position: absolute;
+    top: 6px;
+    left: 6px;
+    background-color: white;
+    /* cette propriété ajoute une barre de défilement et empêche le débordement */
+    overflow: auto;
+}
+.div_menu_gestion_partie a {
+    color: #483e61;
+}
+.div_menu_gestion_partie .div_menu_temps {
+    position: absolute;
+    width: 100%;
+    height: 30px;
+    background-color: #d7c37d;
+    text-align: center;
+}
+.div_menu_gestion_partie .div_menu_temps .span_element {
+    position: relative;
+    top: 5px;
+    font-weight: bold;
+}
+.div_menu_gestion_partie .div_menu_equipe_action_commerciale {
+    position: absolute;
+    top: 35px;
+    left: 0px;
+    width: 100%;
+    height: 30px;
+    background-color: #a3beca;
+}
+.div_menu_gestion_partie .div_menu_equipe_action_commerciale .div_element_liste {
+    margin: 5px;
+    text-align: center;
+}
+.div_menu_gestion_partie .div_menu_animation {
+    position: absolute;
+    top: 70px;
+    left: 0px;
+    width: 100%;
+    height: 120px;
+    background-color: #d7c37d;
+}
+.div_menu_gestion_partie .div_menu_animation .div_element_liste {
+    margin-left: 5px;
+    font-size: 10pt;
+}
+.div_menu_gestion_partie .div_menu_historique {
+    position: absolute;
+    top: 195px;
+    left: 0px;
+    width: 100%;
+    height: 73px;
+    background-color: #d7c37d;
+}
+.div_menu_gestion_partie .div_menu_historique .div_element_liste {
+    margin-left: 5px;
+    font-size: 10pt;
+}
+.div_menu_gestion_partie .div_menu_parametres_partie {
+    position: absolute;
+    top: 273px;
+    left: 0px;
+    width: 100%;
+    height: 73px;
+    background-color: #d7c37d;
+}
+.div_menu_gestion_partie .div_menu_parametres_partie .div_element_liste {
+    margin-left: 5px;
+    font-size: 10pt;
+}
+/* ? */
+.div_menu_gauche {
+    width: 100%;
+    height: 50px;
+    top: 50px;
+    position: absolute;
+    background-color: purple;
+}
+/* les div de différents niveaux */
+.div_element_liste h3 {
+    color: white;
+}
+#div_niveau_un {
+    width: 280px;
+    height: 240px;
+    top: -2px;
+    left: 0px;
+    position: absolute;
+    /* cette propriété ajoute une barre de défilement et empêche le débordement */
+    /*overflow: auto;*/
+    display: block;
+    border-width: 1px;
+    border-style: solid;
+    border-color: white;
+    background-color: #d2dce4;
+}
+#div_niveau_deux {
+    width: 280px;
+    height: 240px;
+    top: -2px;
+    left: 285px;
+    position: absolute;
+    /* cette propriété ajoute une barre de défilement et empêche le débordement */
+    overflow: auto;
+    display: block;
+    border-width: 1px;
+    border-style: solid;
+    border-color: white;
+    background-color: #d2dce4;
+}
+#div_niveau_trois {
+    width: 565px;
+    height: 245px;
+    top: 243px;
+    left: 0px;
+    position: absolute;
+    /* cette propriété ajoute une barre de défilement et empêche le débordement */
+    overflow: auto;
+    display: block;
+    border-width: 1px;
+    border-style: solid;
+    border-color: white;
+    background-color: #d2dce4;
+}
+#div_niveau_un .div_liste, #div_niveau_deux .div_liste, #div_niveau_trois .div_liste {
+    margin: 5px;
+}
+#div_niveau_un .div_liste .div_titre_liste, #div_niveau_deux .div_liste .div_titre_liste {
+    margin-top: 0px;
+    margin-bottom: 0px;
+}
+#div_niveau_un .div_categorie a, #div_niveau_deux .div_categorie a {
+    color: #483e61;
+    font-size: 10pt;
+}
+#div_niveau_un .div_categorie .div_lien_bas {
+}
+#div_niveau_un .div_categorie .div_liste {
+}
+#div_niveau_un .div_categorie .div_liste .div_element_liste .span_element_liste_un {
+}
+#div_niveau_un .div_categorie .div_liste .div_element_liste .span_element_liste_deux {
+}
+#div_niveau_un .div_categorie .div_liste .div_element_liste .span_element_liste_trois {
+}
+#div_niveau_deux .div_categorie .div_liste .div_titre_liste .div_titre_categorie_a {
+    position: absolute;
+    top: 14px;
+    left: 82px;
+}
+#div_niveau_deux .div_categorie .div_liste .div_titre_liste .div_titre_categorie_e {
+    position: absolute;
+    top: 14px;
+    left: 134px;
+}
+#div_niveau_deux .div_categorie .div_liste {
+    position: absolute;
+    left: 0px;
+    top: 0px;
+    width: 275px;
+    height: 195px;
+}
+#div_niveau_deux .div_categorie .div_lien_bas {
+    margin: 5px;
+}
+#div_niveau_deux .div_categorie .div_liens_bas .span_element_liste_droite {
+    position: absolute;
+    top: 5px;
+    left: 50px;
+}
+#div_niveau_trois .div_liste .span_element_liste_gauche, #div_niveau_trois .div_liste .span_element_liste_droite {
+    font-size: 10pt;
+}
+#div_niveau_trois .div_liste {
+    position: absolute;
+    left: 0px;
+    top: 10px;
+    width: 555px;
+    height: 230px;
+    /* cette propriété ajoute une barre de défilement et empêche le débordement */
+    overflow: auto;
+}
+#div_niveau_trois .div_liste .div_liste_effet {
+    position: absolute;
+    top: 95px;
+    width: 100%;
+    height: 135px;
+    /* cette propriété ajoute une barre de défilement et empêche le débordement */
+    overflow: auto;
+}
+#div_niveau_trois .div_supprimer_effet {
+    position: absolute;
+    left: 535px;
+    top: 110px;
+    /* cette propriété ajoute une barre de défilement et empêche le débordement */
+    overflow: auto;
+}
+#div_niveau_trois .div_supprimer_effet .div_supprimer_effet_icone {
+    height: 22px;
+    text-align: center;
+}
+#div_niveau_trois .div_liste .div_liste_effet .div_element_liste {
+    position: relative;
+    left: 0px;
+    /* cette propriété ajoute une barre de défilement et empêche le débordement */
+    overflow: auto;
+}
+#div_niveau_trois .div_gestion_action_evenement_sauvegarder {
+    position: absolute;
+    left: 500px;
+    top: 0px;
+    width: 30px;
+    height: 30px;
+}
+#div_niveau_trois .div_gestion_action_evenement_ajouter_effet {
+    position: absolute;
+    left: 0px;
+    top: 215px;
+    width: 100px;
+    height: 30px;
+}
+/* si l'on veut un pdf, on doit mettre le fond en blanc */
+.pdf {
+    background-color: white;
+}
+.div_apercu_pdf {
+    width: 600px;
+    height: 1184px;
+}
+/* div qui s'affiche en cas de clic sur un lien */
+.div_loading_area {
+    width: 35px;
+    height: 35px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    background-image: url('../images/loading.gif');
+    display: none;
+}
+/* les éventuels messages de succès et erreur */
+.div_notice {
+    position: absolute;
+    background-color: #00FF33;
+    top: 120px;
+    left: 50%;
+    margin-left: -100px;
+    width: 400px;
+    height: 100px;
+    border-width: 1px;
+    border-style: solid;
+    border-color: black;
+}
+.div_error {
+    position: absolute;
+    background-color: #FF6666;
+    top: 120px;
+    left: 50%;
+    margin-left: -100px;
+    width: 400px;
+    height: 100px;
+    border-width: 1px;
+    border-style: solid;
+    border-color: black;
+}
+.div_notice .div_flash, .div_error .div_flash {
+    margin: 5px;
+}
+.div_notice .div_fermer, .div_error .div_fermer {
+    position: absolute;
+    top: 70px;
+    left: 180px;
+}
+/* positionnement des liens de la page/vue Accueil */
+.div_lien_page_accueil {
+    position: absolute;
+    top: 60px;
+    left: 50px;
+}
+/* le bouton logout */
+.div_se_deconnecter {
+    width: 20px;
+    height: 20px;
+    top: 10px;
+    left: 770px;
+    position: absolute;
+}
+.div_se_deconnecter a {
+    color: white;
+}
+/* personnalisation de la page/vue index scenarios */
+/* personnalisation de la page/vue index parties */
+.div_scenarios, .div_parties {
+    position: absolute;
+    top: 30px;
+    left: 30px;
+}
+.div_scenarios .div_liste, .div_parties .div_liste {
+    position: absolute;
+    top: 40px;
+    left: 0px;
+    width: 350px;
+}
+/* une couleur pour le scénario */
+.div_scenarios .div_titre_liste {
+    background-color: #a3beca;
+    height: 40px;
+    border-width: 1px;
+    border-style: solid;
+    border-color: white;
+}
+/* une couleur pour la partie */
+.div_parties .div_titre_liste {
+    background-color: #d7c37d;
+    height: 40px;
+    border-width: 1px;
+    border-style: solid;
+    border-color: white;
+}
+.div_scenarios .div_titre_liste h1, .div_parties .div_titre_liste h1 {
+    position: absolute;
+    left: 10px;
+}
+.div_scenarios .div_espace_liste, .div_parties .div_espace_liste {
+    height: 15px;
+}
+/* une couleur pour le scénario */
+.div_scenarios .div_element_liste .div_element_liste_texte, .div_scenarios .div_element_liste .div_element_liste_edit, .div_scenarios .div_element_liste .div_element_liste_copy, .div_scenarios .div_element_liste .div_element_liste_delete {
+    background-color: #a3beca;
+    border-width: 1px;
+    border-style: solid;
+    border-color: white;
+    float: left;
+    width: 30px;
+    height: 40px;
+}
+/* une couleur pour la partie */
+.div_parties .div_element_liste .div_element_liste_texte, .div_parties .div_element_liste .div_element_liste_edit, .div_parties .div_element_liste .div_element_liste_copy, .div_parties .div_element_liste .div_element_liste_delete, .div_parties .div_element_liste .div_element_liste_texte_court, .div_parties .div_element_liste .div_element_liste_texte_moyen, .div_parties .div_element_liste .div_element_liste_texte_total {
+    background-color: #d7c37d;
+    border-width: 1px;
+    border-style: solid;
+    border-color: white;
+    float: left;
+    width: 30px;
+    height: 40px;
+}
+/* taille des cellules différentes pour le scénario */
+.div_scenarios .div_element_liste .div_element_liste_texte {
+    width: 252px;
+}
+.span_element_liste_texte {
+    vertical-align: middle;
+    margin: 0px;
+}
+/* taille des cellules différentes pour la partie */
+.div_parties .div_element_liste .div_element_liste_texte {
+    width: 284px;
+}
+.div_parties .div_element_liste .div_element_liste_texte_court {
+    width: 140px;
+}
+.div_parties .div_element_liste .div_element_liste_texte_moyen {
+    width: 206px;
+}
+.div_parties .div_element_liste .div_element_liste_texte_total {
+    width: 348px;
+}
+/* . */
+.div_scenarios .div_element_liste .div_element_liste_texte .span_element_liste_texte, .div_scenarios .div_element_liste .div_element_liste_edit .span_element_liste_texte, .div_scenarios .div_element_liste .div_element_liste_copy .span_element_liste_texte, .div_scenarios .div_element_liste .div_element_liste_delete .span_element_liste_texte, .div_parties .div_element_liste .div_element_liste_texte .span_element_liste_texte, .div_parties .div_element_liste .div_element_liste_edit .span_element_liste_texte, .div_parties .div_element_liste .div_element_liste_copy .span_element_liste_texte, .div_parties .div_element_liste .div_element_liste_delete .span_element_liste_texte, .div_parties .div_element_liste .div_element_liste_texte_court .span_element_liste_texte, .div_parties .div_element_liste .div_element_liste_texte_moyen .span_element_liste_texte {
+    position: relative;
+    top: 10px;
+    left: 10px;
+}
+.div_parties .div_element_liste .div_element_liste_texte_total .span_element_liste_texte {
+    position: relative;
+    top: 10px;
+    left: 150px;
+}
+/* on change la couleur de tous les liens */
+#div_contenu_gestion_partie a {
+    color: #483e61;
+}
+/* page/vue parametres_partie */
+#div_contenu_gestion_partie .div_parametres_partie {
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    width: 360px;
+    height: 100px;
+    background-color: #e5dbaa;
+}
+/* page/vue images equipes */
+#div_contenu_gestion_partie .div_images_equipes {
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    width: 350px;
+    height: 485px;
+    background-color: #e5dbaa;
+}
+#div_contenu_gestion_partie .div_images_equipes .div_equipes {
+    position: absolute;
+    top: 0px;
+    left: 65px;
+    width: 219px;
+    height: 30px;
+}
+#div_contenu_gestion_partie .div_images_equipes .div_hr {
+    position: absolute;
+    top: 20px;
+    left: 0px;
+    width: 350px;
+    height: 5px;
+}
+#div_contenu_gestion_partie .div_images_equipes .div_tableau {
+    position: absolute;
+    top: 35px;
+    left: 15px;
+    width: 330px;
+    height: 400px;
+}
+#div_contenu_gestion_partie .div_images_equipes .td_annee_trimestre {
+    font-size: 10pt;
+    width: 100px;
+}
+#div_contenu_gestion_partie .div_images_equipes td {
+    font-size: 10pt;
+}
+#div_contenu_gestion_partie .div_images_equipes td input {
+    height: 12px;
+}
+#div_contenu_gestion_partie .div_images_equipes .tr_espace {
+    height: 5px;
+}
+#div_contenu_gestion_partie .div_images_equipes .td_espace {
+    width: 20px;
+}
+#div_contenu_gestion_partie .div_images_equipes .div_submit {
+    position: absolute;
+    top: 460px;
+    left: 320px;
+}
+
+table.liste_effet {
+    font-size : 10pt;
+}
+
+table .liste_effet {
+}
+
+
+/* page/vue événement */
+#div_contenu_gestion_partie #div_evenement {
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    width: 450px;
+    height: 150px;
+    background-color: #e5dbaa;
+    font-size: 10pt;
+}
+#div_contenu_gestion_partie #div_evenement #div_tableau_evenement {
+    position: absolute;
+    top: 0px;
+    left: 20px;
+    width: 430px;
+    height: 150px;
+}
+#div_contenu_gestion_partie #div_evenement #div_tableau_evenement .th_categorie_nom {
+    text-align: left;
+}
+#div_contenu_gestion_partie #div_evenement #div_afficher_evenement {
+    position: absolute;
+    top: 178px;
+    left: 0px;
+    width: 450px;
+    /*height: 180px;*/
+    border-width: 1px;
+    border-style: solid;
+    border-color: black;
+}
+#div_contenu_gestion_partie #div_evenement #div_afficher_evenement .div_afficher_evenement_texte {
+    /*position: absolute;*/
+    top: -15px;
+    margin: 5px;
+    width: 440px;
+    /*height: 115px;*/
+}
+.p_even_categorie_nom {
+    position: absolute;
+    top: 40px;
+    left: 0px;
+}
+#div_contenu_gestion_partie #div_evenement #div_afficher_evenement .div_afficher_evenement_liens {
+    /*position: absolute;*/
+    top: 155px;
+    margin: 5px;
+    width: 440px;
+    /*height: 20px;*/
+}
+/* page/vue étude de marché */
+#div_contenu_gestion_partie .div_etude_de_marche {
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    width: 450px;
+    height: 150px;
+    background-color: #e5dbaa;
+    font-size: 10pt;
+}
+#div_contenu_gestion_partie .div_etude_de_marche .div_contenu_etude_de_marche {
+    position: relative;
+    top: 5px;
+    left: 5px;
+    width: 430px;
+    height: 120px;
+}
+#div_contenu_gestion_partie .div_etude_de_marche .div_contenu_etude_de_marche .td_espace {
+    width: 15px;
+}
+#div_contenu_gestion_partie .div_etude_de_marche .div_icone_pdf {
+    position: relative;
+    top: 7px;
+    left: 63px;
+}
+/* page/vue actionn */
+#div_contenu_gestion_partie .div_actionn {
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    /* 5px marges, 56px équipes, 5px marges, 187px categorie, 5px marges, 187px affichage action, 5px marges */
+    width: 450px;
+    height: 180px;
+    background-color: #e5dbaa;
+    font-size: 10pt;
+}
+#div_contenu_gestion_partie .div_actionn .div_equipes_actionn {
+    position: absolute;
+    top: 5px;
+    left: 5px;
+    width: 56px;
+    height: 175px;
+}
+#div_contenu_gestion_partie .div_actionn .div_categorie_actionn {
+    position: absolute;
+    top: 5px;
+    left: 66px;
+    width: 190px;
+    height: 175px;
+}
+#div_contenu_gestion_partie .div_actionn #div_affichage_actionn {
+    position: absolute;
+    top: 5px;
+    left: 258px;
+    width: 187px;
+    height: 175px;
+}
+#div_contenu_gestion_partie #div_affichage_texte_actionn {
+    position: absolute;
+    top: 184px;
+    left: 0px;
+    width: 448px;
+    height: 220px;
+    border-width: 1px;
+    border-style: solid;
+    border-color: black;
+    font-size: 10pt;
+}
+#div_contenu_gestion_partie #div_affichage_texte_actionn .div_affichage_texte_action_titre {
+    position: absolute;
+    top: 5px;
+    left: 5px;
+    width: 438px;
+    height: 30px;
+}
+#div_contenu_gestion_partie #div_affichage_texte_actionn .div_affichage_texte_action_description {
+    position: absolute;
+    top: 120px;
+    left: 5px;
+    width: 438px;
+    height: 105px;
+}
+#div_contenu_gestion_partie #div_affichage_texte_actionn .div_affichage_texte_action_liens {
+    position: absolute;
+    top: 200px;
+    left: 5px;
+    width: 438px;
+    height: 20px;
+}
+.p_actionn_categorie_nom {
+    position: absolute;
+    top: 0px;
+    left: 110px;
+}
+.p_actionn_action_nom {
+    position: absolute;
+    top: 40px;
+    left: 110px;
+}
+/* non utilisé */
+#div_contenu_gestion_partie #div_affichage_texte_actionn .div_affichage_texte_action_resultat {
+    position: absolute;
+    top: 95px;
+    left: 5px;
+    width: 438px;
+    height: 50px;
+    background-color: yellow;
+}
+/* les 4 pages/vues d'action commerciale */
+#div_action_commerciale {
+}
+#div_action_commerciale .div_lien_page_index {
+    position: absolute;
+    top: 60px;
+    left: 50px;
+}
+#div_action_commerciale .div_mode_animateur {
+    position: absolute;
+    top: 430px;
+    left: 440px;
+    width: 340px;
+    height: 40px;
+    background: #d2dce4;
+}
+#div_action_commerciale .div_mode_animateur .span_mode_animateur {
+    position: absolute;
+    top: 5px;
+    left: 5px;
+}
+#div_action_commerciale .div_ac_2_texte {
+    position: absolute;
+    top: 30px;
+    left: 50px;
+    width: 275px;
+    height: 80px;
+}
+#div_action_commerciale .div_ac_2_client {
+    position: absolute;
+    top: 120px;
+    left: 50px;
+    width: 275px;
+    height: 40px;
+    background-color: #d2dce4;
+}
+#div_action_commerciale .div_ac_2_client .span_ac_2_client {
+    position: absolute;
+    top: 8px;
+    left: 5px;
+}
+#div_action_commerciale .div_ac_2_client .span_ac_2_client .span_ac_2_client_marche {
+    position: relative;
+    left: 120px;
+}
+#div_action_commerciale .div_ac_2_resultat {
+    position: absolute;
+    top: 180px;
+    left: 50px;
+    width: 275px;
+    height: 220px;
+    background-color: #d2dce4;
+}
+#div_action_commerciale .div_ac_2_resultat .span_ac_2_resultat_quantite {
+    position: absolute;
+    top: 5px;
+    left: 5px;
+}
+#div_action_commerciale .div_ac_2_resultat .span_ac_2_resultat_quantite_droite {
+    position: absolute;
+    top: 5px;
+    left: 180px;
+}
+#div_action_commerciale .div_ac_2_resultat .span_ac_2_resultat_prix {
+    position: absolute;
+    top: 55px;
+    left: 5px;
+}
+#div_action_commerciale .div_ac_2_resultat .span_ac_2_resultat_prix_droite {
+    position: absolute;
+    left: 145px;
+}
+#div_action_commerciale .div_ac_2_resultat .span_ac_2_resultat_conditions {
+    position: absolute;
+    top: 135px;
+    left: 5px;
+}
+#div_action_commerciale .div_ac_2_resultat .span_ac_2_resultat_conditions_droite {
+    position: absolute;
+    left: 145px;
+    width: 75px;
+}
+/* les boutons des équipes sur la page index_ac */
+a.bouton_rouge {
+    width: 200px;
+    height: 30px;
+    margin: 5px;
+    text-align: center;
+    display: block;
+    font-weight: bold;
+    text-decoration: none;
+   /*  background: #a5adcb;*/
+    background-color: #dadada;
+    color: #483e61;
+}
+a.bouton_rouge:hover {
+    /* background-color: #8f96b0; */
+    background-color: red;
+}
+a.bouton_jaune {
+    width: 200px;
+    height: 30px;
+    margin: 5px;
+    text-align: center;
+    display: block;
+    font-weight: bold;
+    text-decoration: none;
+    background-color: #dadada;
+    color: #483e61;
+}
+a.bouton_jaune:hover {
+    /* background-color: #8f96b0; */
+    background-color: yellow;
+}
+a.bouton_bleu {
+    width: 200px;
+    height: 30px;
+    margin: 5px;
+    text-align: center;
+    display: block;
+    font-weight: bold;
+    text-decoration: none;
+    background-color: #dadada;
+    color: #483e61;
+}
+a.bouton_bleu:hover {
+    /* background-color: #8f96b0; */
+    background-color: blue;
+    color: white;
+}
+a.bouton_noir {
+    width: 200px;
+    height: 30px;
+    margin: 5px;
+    text-align: center;
+    display: block;
+    font-weight: bold;
+    text-decoration: none;
+    background-color: #dadada;
+    color: #483e61;
+}
+a.bouton_noir:hover {
+    /* background-color: #8f96b0; */
+    background-color: black;
+    color: white;
+}
+/* bouton action commcerciale */
+#div_action_commerciale .bouton_ac_1 {
+    position: absolute;
+    top: 375px;
+    left: 350px;
+}
+#div_action_commerciale .bouton_ac_2 {
+    position: absolute;
+    top: 375px;
+    left: 450px;
+}
+#div_action_commerciale .bouton_ac_3 {
+    position: absolute;
+    top: 375px;
+    left: 550px;
+}
+/* page proposition_1_ac */
+#div_action_commerciale .ac_marche {
+    position: absolute;
+    top: 50px;
+    left: 50px;
+    width: 280px;
+    height: 110px;
+    background-color: #d2dce4;
+}
+#div_action_commerciale .ac_budget_commercial {
+    position: absolute;
+    top: 170px;
+    left: 50px;
+    width: 280px;
+    height: 110px;
+    background-color: #d2dce4;
+}
+#div_action_commerciale .ac_prix {
+    position: absolute;
+    top: 290px;
+    left: 50px;
+    width: 280px;
+    height: 110px;
+    background-color: #d2dce4;
+}
+#div_action_commerciale .ac_historique {
+    position: absolute;
+    top: 50px;
+    left: 50px;
+    width: 280px;
+    height: 220px;
+    background-color: #d2dce4;
+}
+#div_action_commerciale div.ac_marche .span_ac_marche, #div_action_commerciale .ac_budget_commercial .span_ac_budget_commercial, #div_action_commerciale .ac_prix .span_ac_prix {
+    position: absolute;
+    top: 5px;
+    left: 5px;
+    width: 275px;
+    height: 105px;
+}
+.span_ac_budget_commercial_liste .td_span_ac_budget_commercial {
+    width: 140px;
+}
+#div_action_commerciale .ac_marche .span_ac_marche .span_ac_marche_liste {
+    position: absolute;
+    top: 10px;
+    left: 180px;
+}
+#div_action_commerciale .ac_budget_commercial .span_ac_budget_commercial .span_ac_budget_commercial_liste {
+    position: absolute;
+    top: 25px;
+    left: 30px;
+}
+#div_action_commerciale .ac_prix .span_ac_prix .span_ac_prix_liste {
+    position: absolute;
+    top: 25px;
+    left: 30px;
+}
+#div_action_commerciale .ac_historique .span_ac_marche {
+    position: absolute;
+    top: 10px;
+    left: 5px;
+}
+#div_action_commerciale .ac_historique .span_ac_budget_commercial {
+    position: absolute;
+    top: 50px;
+    left: 5px;
+    width: 200px;
+}
+#div_action_commerciale .ac_historique .span_ac_budget_commercial .span_ac_budget_commercial_liste {
+    position: absolute;
+    top: 20px;
+    left: 30px;
+}
+.span_ac_budget_commercial .span_ac_budget_commercial_liste .td_ac_pub_prosp {
+    width: 137px;
+}
+#div_action_commerciale .ac_historique .span_ac_2_resultat_prix {
+    position: absolute;
+    top: 135px;
+    left: 5px;
+}
+.span_ac_2_resultat_prix_liste {
+    position: absolute;
+    top: 20px;
+    left: 30px;
+    width: 300px;
+}
+#div_action_commerciale .ac_historique .span_ac_2_resultat_prix .span_ac_2_resultat_prix_droite {
+    position: absolute;
+    left: 145px;
+    width: 100px;
+}
+#div_action_commerciale .ac_historique .span_ac_2_resultat_prix .span_ac_3_resultat_prix_liste {
+    position: absolute;
+    top: 20px;
+    left: 30px;
+}
+
+/* page/vue renouvellement de commande */
+.div_renouvellement_de_cmd {
+    width: 400px;
+    top: 0px;
+    left: 0px;
+    background-color: #e5dbaa;
+    font-size: 10pt;
+}
+.div_renouvellement_de_cmd .div_contenu_rcmd {
+    padding : 5px;
+}
+.div_renouvellement_de_cmd .div_contenu_rcmd .div_equipe_rcmd {
+    width: 378px;
+    position: relative;
+    border-width: 1px;
+    border-style: solid;
+    border-color: black;
+    margin: 5px;
+}
+.div_renouvellement_de_cmd .div_contenu_rcmd .div_equipe_rcmd .div_equipe_rcmd_liens {
+    position: relative;
+    top: 5px;
+    left: 5px;
+}
+.div_renouvellement_de_cmd .div_lien_afficher_tout {
+    padding : 5px;
+}
+/* page/vue récapitulatif des actions commerciales */
+.div_recapitulatif_ac {
+    width: 585px;
+    height: 480px;
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    /*background-color: #e5dbaa;*/
+    font-size: 10pt;
+    background-attachment: fixed;
+    /* cette propriété ajoute une barre de défilement et empêche le débordement */
+    overflow: auto;
+}
+.div_recapitulatif_ac .div_contenu_r_ac {
+    position: absolute;
+    top: 5px;
+    left: 1px;
+}
+.div_recapitulatif_ac .div_contenu_r_ac .div_equipe_r_ac {
+    width: 555px;
+    position: relative;
+    border-width: 1px;
+    border-style: solid;
+    border-color: black;
+    margin: 5px;
+}
+.div_recapitulatif_ac .div_contenu_r_ac .div_equipe_r_ac .div_equipe_r_ac_liens {
+    position: relative;
+    top: 5px;
+    left: 1px;
+}
+/* page/vue récapitulatif des équipes */
+.div_recapitulatif_equipes {
+    width: 550px;
+    height: 480px;
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    background-color: #e5dbaa;
+    font-size: 10pt;
+    background-attachment: fixed;
+    /* cette propriété ajoute une barre de défilement et empêche le débordement */
+    overflow: auto;
+}
+.div_recapitulatif_equipes .div_contenu_equipes {
+    position: absolute;
+    top: 5px;
+    left: 5px;
+}
+/* ... */
+.div_liste {
+}
+
+.category_list {
+  overflow :auto;
+  height : 140px;
+  margin-bottom : 15px;
+}
+
+.div_element_liste {
+}
+
+.div_element_liste_texte {
+}
+.div_element_liste_edit {
+}
+.div_element_liste_copy {
+}
+.div_element_liste_delete {
+}
+/* ... */
+.tableau_equipe {
+}
+/* les liens des équipes */
+
+#div_lien_menu_lien a {
+    color: white;
+}
+.span_white {
+    color: white;
+}
+a.lien_rj {
+    color: black;
+}
+a.lien_bn {
+    color: white;
+}
+.span_rouge, .rouge, .Rouge {
+    background-color: red;
+    width: 50px;
+    text-align: center;
+}
+.span_jaune, .jaune, .Jaune {
+    background-color: yellow;
+    width: 50px;
+    text-align: center;
+}
+.span_bleu, .bleu, .Bleu {
+    background-color: blue;
+    color: white;
+    width: 50px;
+    text-align: center;
+}
+.span_noir, .noir, .Noir {
+    background-color: black;
+    color: white;
+    width: 50px;
+    text-align: center;
+}
+.p_rouge, .p_Rouge {
+    background-color: red;
+    width: 100px;
+    text-align: center;
+    text-transform : capitalize;
+    font-size: 16pt;
+}
+.p_jaune, .p_Jaune {
+    background-color: yellow;
+    width: 100px;
+    text-align: center;
+    text-transform : capitalize;
+    font-size: 16pt;
+}
+.p_bleu, .p_Bleu {
+    background-color: blue;
+    width: 100px;
+    text-align: center;
+    text-transform : capitalize;
+    font-size: 16pt;
+    color: white;
+}
+.p_noir, .p_Noir {
+    background-color: black;
+    width: 100px;
+    text-align: center;
+    text-transform : capitalize;
+    font-size: 16pt;
+    color: white;
+}
+/* on transforme les liens de la page/vue Accueil en bouton */
+a.bouton_1 {
+    width: 200px;
+    height: 20px;
+    text-align: center;
+    display: block;
+    font-weight: bold;
+    text-decoration: none;
+    background: #d7c37d;
+    color: #483e61;
+}
+a.bouton_1:hover {
+    background-color: #a99962;
+}
+a.bouton_2 {
+    width: 200px;
+    height: 20px;
+    text-align: center;
+    display: block;
+    font-weight: bold;
+    text-decoration: none;
+    background: #a5adcb;
+    color: #483e61;
+}
+a.bouton_2:hover {
+    background-color: #8f96b0;
+}
+/* ... */
+.div_lien_bas {
+}
+.div_ajouter_effet {
+}
+.div_supprimer_effet {
+}
+#div_evenement {
+}
+.div_etude_de_marche {
+}
+/* ... */
+.span_element_liste_gauche {
+    float: left;
+    font-size: 10pt;
+}
+.span_element_liste_droite {
+    font-size: 10pt;
+}
+.element_tout_a_droite {
+    text-align: right;
+}
+/* les inputs, c'est ici qu'on définit la taille de base */
+.input_parametre {
+    width: 50px;
+}
+.textfield_images_equipes {
+    width: 20px;
+}
+/* les titres et autres */
+h1 {
+    font-size: 16pt;
+    color: #483e61;
+    margin-top: 10px;
+}
+h2 {
+}
+h3 {
+    margin: 5px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    font-size: 12pt;
+}
+h4 {
+    text-decoration:underline;
+    margin: 5px;
+    padding: 0px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    font-size: 10pt;
+    text-decoration: none;
+}
+p.titre {
+    font-size: 14pt;
+}
+.hr_blanc {
+    color: white;
+    margin-top: 2px;
+}
+.bouton {
+/* border: none;
+    color: #926dae;
+    width: 75px;
+    height: 20px; */
+}
+.bouton_ac {
+/* border: none;
+    color: #926dae;
+    width: 75px;
+    height: 20px; */
+}
+
+
+.overlay {
+    height: 48px;
+    left: 750px;
+    position: absolute;
+    top: 110px;
+    width: 48px;
+}
+
+#locker {
+  position : absolute;
+  width : 100%;
+  height : 100%;
+  background-color: #bbb;
+  opacity: 0.5;
+  z-index : 10000;
+}
+
+.selected {
+  font-weight : bold;
+}
+
+
+.selected_entry {
+  font-weight : bold;
+}
+
+
+
+div #timer{
+  position : absolute;
+  right : 100px;
+  display : none;
+}
+
+pre {
+    font-family : Arial, Verdana
+}
+
+tr.vspace {
+  height : 60px;
+}
+
+div.button_retour {
+   left : 450px;
+   position : absolute;
+   top: 375px;
+}

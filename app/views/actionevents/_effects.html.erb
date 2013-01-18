@@ -1,0 +1,23 @@
+
+<table id="effects_<%= @action_event.id %>" class="liste_effet">
+    <tr>
+       <th />
+       <th><%= t('donnee_programme.valeur')%> </th>
+       <th><%= t('edition_a_e_controller.edition_a_e_views.edit_view.duree_en_trimestre')%> </th>
+        <% for marche in @script.marches do %>
+           <th>
+	     <%= marche.marche_zone[0, 1].capitalize + marche.marche_clientele[0, 1].capitalize %> 
+	   </th>
+       <% end %>
+       <th />
+       <th />
+    </tr>
+
+<% for @effect in @action_event.effets do %>
+    <%= render :partial => 'effect' %>
+<% end %>
+
+</table>
+
+<%= link_to image_tag("icone/new.gif"), ajouter_effet_scenario_actionevent_path(:scenario_id => @script.id, :cat_id => @categorie.id, :id => @action_event.id) , :remote => true %>
+

@@ -1,0 +1,24 @@
+<tr id="effect_<%= @effect.id%>" class="<%= if @effect.errors.length > 0 then "error" end %>">
+    <td>
+       <%= select_tag("effet_domaine_#{@effect.id.to_s}", options_for_select(helper_rendre_liste_domaine(), @effect.domaine)) %>
+    </td>
+    <td> 
+       <%= text_field_tag("effet_valeur_#{@effect.id}", @effect.valeur.to_s, :size => 2) %></td>
+    <td> 
+       <%= text_field_tag("effet_trimestre_#{@effect.id}", 
+             @effect.nombre_de_trimestre.to_s, :size => 2) %>
+    </td>
+    <% for marche in @script.marches do %>
+      <% checked = @effect.marches.exists?(marche.id) %>
+      <td>
+          <% if checked then %>
+              <%= check_box_tag("effet_marche_#{@effect.id.to_s}_#{marche.id.to_s}", '1', true)%>
+	  <% else %>
+              <%= check_box_tag("effet_marche_" + @effect.id.to_s + "_" + marche.id.to_s)%>
+	  <% end %>
+      </td>
+    <% end %>
+    <td>
+    <%= link_to image_tag('icone/delete.gif'), destroy_effet_scenario_actionevent_path(:scenario_id => @script.id, :cat_id => @categorie.id, :id => @action_event.id, :effect_id => @effect.id), :method => :delete, :remote => true  %>
+    </td>
+</tr>

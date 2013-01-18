@@ -1,0 +1,28 @@
+<div class="div_parametres_partie">
+        <%= form_tag(partie_update_coeff_path(:partie_id => @partie.id), :remote => true) do %>
+    <table>
+            <tr>
+                <td>
+                    <%= t('parametres_partie_controller.parametres_partie_views.index_view.coefficient_quantite_marche') %>
+                </td>
+                <td>
+                    <%= text_field_tag(:coef_quantite, @partie.coefficient_quantite_marche) %>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <%= t('parametres_partie_controller.parametres_partie_views.index_view.coefficient_prix') %>
+                </td>
+                <td>
+                    <%= text_field_tag(:coef_prix, @partie.coefficient_prix) %>
+                <td>
+            </tr>
+            <tr>
+                <td></td>
+                <td>
+                    <%= image_submit_tag('icone/update.gif') %>
+                </td>
+            </tr>
+    </table>
+        <% end %>
+</div>

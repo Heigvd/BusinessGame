@@ -1,0 +1,51 @@
+<%= form_tag(proposition_4_ac_partie_action_commerciale_path(:partie_id => @partie.id, :equipe => @equipe, :id => @action_commerciale.id), :remote => true) do %>
+    <div class="ac_historique">
+        <span class="span_ac_marche">
+            <b><%= t('action_commerciale_controller.action_commerciale_views.proposition_2_ac.client') %>: </b><%= @action_commerciale.marche.marche_zone[0, 1].capitalize + @action_commerciale.marche.marche_clientele[0, 1].capitalize %>
+        </span>
+
+        <span class="span_ac_budget_commercial">
+            <b><%= t('action_commerciale_controller.action_commerciale_views.proposition_1_ac.budget_commercial') %></b>
+            <span class="span_ac_budget_commercial_liste">
+                <table>
+                    <tr>
+                        <td class="td_span_ac_budget_commercial"> <%= t('action_commerciale_controller.action_commerciale_views.proposition_1_ac.publicite') + ' :' %></td>
+                        <td> <%= @action_commerciale.publicite %></td>
+                    </tr>
+                    <tr>
+                        <td class="td_span_ac_budget_commercial"><%= t('action_commerciale_controller.action_commerciale_views.proposition_1_ac.prospection') + ' :' %></td>
+                        <td> <%= @action_commerciale.prospection %></td>
+                    </tr>
+                </table>
+            </span>
+        </span>
+
+        <span class="span_ac_2_resultat_prix">
+            <b><%= t('action_commerciale_controller.action_commerciale_views.proposition_2_ac.ancien_prix_et_date_paiement') %></b>
+            <span class="span_ac_3_resultat_prix_liste">
+                <%= t('action_commerciale_controller.action_commerciale_views.proposition_2_ac.prix_au_mille') %> :
+                <span class="span_ac_2_resultat_prix_droite"><%= helper_ajouter_guillement_millier (@action_commerciale.prix_unitaire * 1000).to_i %></span>
+                <br />
+    		<%= t('action_commerciale_controller.action_commerciale_views.proposition_1_ac.delai_paiement')%> :
+                <span class="span_ac_2_resultat_prix_droite"><%= raw @action_commerciale.delai_de_paiement %></span>
+            </span>
+        </span>
+    </div>
+
+    <div class="ac_prix">
+        <span class="span_ac_prix">
+            <b><%= t('action_commerciale_controller.action_commerciale_views.proposition_1_ac.nouvelle_proposition') %></b>
+            <span class="span_ac_prix_liste"><%= raw helper_afficher_choix_prix_ac @partie, @equipe, (@action_commerciale.prix_unitaire*1000).to_i, @action_commerciale.delai_de_paiement %></span>
+        </span>
+    </div>
+    <div class="bouton_ac_1">
+        <%= submit_tag t('action_commerciale_controller.action_commerciale_views.proposition_1_ac.proposer'), :class => "bouton_ac" %>
+    </div>
+<% end %>
+
+
+    <!--<%#= form_tag(refuser_ac_partie_action_commerciale_path(:partie_id => @partie.id, :id => @action_commerciale.id, :equipe => @equipe), :target => '_blank') do %>
+      <div class="bouton_ac_3">
+        <#%= submit_tag t('action_commerciale_controller.action_commerciale_views.proposition_2_ac.refuser'), :class => "bouton_ac" %>
+      </div>
+    <%# end %>-->

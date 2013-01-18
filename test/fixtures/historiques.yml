@@ -1,0 +1,13 @@
+# Read about fixtures at http://ar.rubyonrails.org/classes/Fixtures.html
+
+one:
+  nom_equipe: MyString
+  annee: 1
+  trimestre: 1
+  numero_de_sequence: 1
+
+two:
+  nom_equipe: MyString
+  annee: 1
+  trimestre: 1
+  numero_de_sequence: 1

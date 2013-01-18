@@ -1,0 +1,43 @@
+<div class="div_menu_gestion_partie">
+    <div class="div_menu_temps">
+        <span class="span_element"><%= raw helper_afficher_an_trimestre @partie %></span>
+    </div>
+    <div class="div_menu_equipe_action_commerciale">
+        <div class="div_element_liste">
+            <%= link_to t('parties_controller.menu.equipe_action_commerciale'), goto_action_commerciale_partie_path(:partie_id => @partie.id) %>
+        </div>
+    </div>
+    <div class="div_menu_animation">
+        <h3><%= t('parties_controller.menu.animation_du_jeu') %></h3>
+        <div class="div_element_liste">
+            <%= link_to t('gestion_partie_controller.gestion_partie_views.index_view.etude_de_marche'), partie_etude_de_marche_index_path(:partie_id => @partie.id), :remote => true, :onClick => 'updateSelected(this);' %>
+        </div>
+        <div class="div_element_liste">
+            <%= link_to t('gestion_partie_controller.gestion_partie_views.index_view.evenement'), partie_evenement_index_path(:partie_id => @partie.id), :remote => true, :onClick => 'updateSelected(this);' %>
+        </div>
+        <div class="div_element_liste">
+            <%= link_to t('gestion_partie_controller.gestion_partie_views.index_view.action'), partie_c_action_index_path(:partie_id => @partie.id), :remote => true, :onClick => 'updateSelected(this);'%>
+        </div>
+        <div class="div_element_liste">
+            <%= link_to t('gestion_partie_controller.gestion_partie_views.index_view.image_des_equipes'), partie_images_equipes_path(:partie_id => @partie.id), :remote => true, :onClick => 'updateSelected(this);' %>
+        </div>
+        <div class="div_element_liste">
+            <%= link_to (t('parties_controller.menu.renouvellement_commandes') + ' (' + helper_rendre_nombre_renouvellement_cmd_annee_en_cours(@partie).to_s + ')'), partie_renouvellement_de_commande_index_path(:partie_id => @partie.id), :remote => true, :onClick => 'updateSelected(this);' %>
+        </div>
+    </div>
+    <div class="div_menu_historique">
+        <h3><%= t('parties_controller.menu.historiques') %></h3>
+        <div class="div_element_liste">
+            <%= link_to t('gestion_partie_controller.gestion_partie_views.index_view.recapitulatif_action_commerciale'), partie_recapitulatif_action_commerciale_index_path(:partie_id => @partie.id), :remote => true, :onClick => 'updateSelected(this);' %>
+        </div>
+    </div>
+    <div class="div_menu_parametres_partie">
+        <h3><%= t('parties_controller.menu.parametres_partie') %></h3>
+        <div class="div_element_liste">
+            <%= link_to t('gestion_partie_controller.gestion_partie_views.index_view.parametres_partie'), partie_edit_coeff_path(:partie_id => @partie.id), :remote => true , :onClick => "updateSelected(this);" %>
+        </div>
+        <div class="div_element_liste">
+            <%= link_to t('gestion_partie_controller.gestion_partie_views.index_view.modifier_scenario'), edit_scenario_path(@partie.id), :onClick => 'updateSelected(this);' %>
+        </div>
+    </div>
+</div>

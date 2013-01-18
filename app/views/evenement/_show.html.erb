@@ -1,0 +1,19 @@
+<div class="div_afficher_evenement_texte">
+     <h3><%= if @pdf == false then raw helper_rendre_nom_equipe_avec_css @equipe else t("equipe.#{@equipe}") end%>
+     <p class="p_even_categorie_nom"><%= t('evenement_controller.evenement_views.index_view.cat') %>: <%= @categorie.nom %></p></h3>
+     <br />
+     <b><%= @evenement.nom %></b>
+     <br />
+     
+     <% for str in @evenement.description.each_line %>
+         <p><%= str %>
+     <% end %>
+
+</div>
+<% if @pdf == false %>
+   <div class="div_afficher_evenement_liens">
+     <%# link_to t('evenement_controller.evenement_views.index_view.accepter'), partie_evenement_accepter_path(:partie_id => @partie.id, :evenement_id => @evenement.id, :equipe => @equipe), :remote => true %>
+     <%= link_to t('evenement_controller.evenement_views.index_view.accepter_et_imprimer'), partie_evenement_accepter_imprimer_path(:partie_id => @partie.id, :evenement_id => @evenement.id, :equipe => @equipe), :target => "_blank" %>
+    </div>
+<% end %>
+

@@ -1,0 +1,2 @@
+module Scenarios::CategoriesActionsEvenementsHelper
+end

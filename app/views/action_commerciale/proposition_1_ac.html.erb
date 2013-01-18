@@ -1,0 +1,35 @@
+
+<div id="timer"></div>
+
+<script>
+
+   var time = <%= @temps%>;
+   var action_commerciale_id = null;
+   updateTime();
+
+   function updateTime(){
+     time -= 1;
+
+     Element.update('timer', '<h1>' + time + '</h1>');
+
+     if (time == 0){
+       if (action_commerciale_id != null){
+         window.open('/parties/<%= @partie.id %>/action_commerciale/' + action_commerciale_id  + '/refuser_ac?equipe=<%= @equipe %>');
+         alert("<%= t('action_commerciale_controller.action_commerciale_views.timeout')%>");
+       } else {
+         alert("<%= t('action_commerciale_controller.action_commerciale_views.timeout_sans')%>");
+       }
+
+       Element.show('locker');
+       setTimeout("window.location = '/parties/<%= @partie.id %>/action_commerciale/index_ac';", 1000);
+     } else {
+        setTimeout("updateTime()", 1000);
+     }
+   }
+</script>
+
+<div id="div_action_commerciale">
+    <%= render :partial => 'proposition_1_ac' %>
+</div>
+
+

@@ -1,0 +1,41 @@
+<div class="div_scenarios">
+    <div class="div_lien_bas">
+        <%= link_to t('scenarios_controller.scenarios_views.index_view.new'), new_scenario_path, :action => "new" %>
+    </div>
+    <div class="div_liste">
+        <div class="div_titre_liste">
+            <h1>
+                <%= t('scenarios_controller.scenarios_views.index_view.liste_des_scenarios') %>
+            </h1>
+        </div>
+        <div class="div_espace_liste">
+        </div>
+        <% for scenario in @listeScenario %>
+            <div class="div_element_liste">
+                <div class="div_element_liste_texte">
+                    <span class="span_element_liste_texte">
+                        <%= helper_limiter_longueur_titre(scenario.nom) %>
+                    </span>
+                </div>
+                <div class="div_element_liste_edit">
+                    <span class="span_element_liste_texte">
+                        <%= link_to image_tag("icone/edit.gif", :border => 0), edit_scenario_path(:id => scenario.id) %>
+                    </span>
+                    </div>
+                <div class="div_element_liste_copy">
+                    <span class="span_element_liste_texte">
+                        <%= link_to image_tag("icone/copy.gif", :border => 0), copier_scenario_path(:id => scenario.id) %>
+                    </span>
+                    </div>
+                <div class="div_element_liste_delete">
+                    <span class="span_element_liste_texte">
+                        <%= link_to image_tag("icone/delete.gif", :border => 0), scenario_path(:id => scenario.id), :method => :delete, :confirm => I18n.t('scenarios_controller.scenarios_views.index_view.confirm_destroy', :scenario => scenario.nom) %>
+                        <%#= form_tag(scenario_path(:id => scenario.id), :method => "delete") do %>
+                        <%#= image_submit_tag("icone/delete.gif", :border => 0) %>
+                        <%# end %>
+                    </span>
+                </div>
+            </div>
+        <% end %>
+    </div>
+</div>

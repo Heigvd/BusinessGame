@@ -1,0 +1,2 @@
+class ParametreAnnee < Parametre
+end

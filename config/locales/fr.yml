@@ -1,0 +1,398 @@
+# Sample localization file for french. Add more files in this directory for other locales.
+# See http://github.com/svenfuchs/rails-i18n/tree/master/rails%2Flocale for starting points.
+
+fr:
+  time:
+    formats:
+      default: "%d.%m.%Y"
+      heure_minute: '%H:%M'
+    
+  equipe:
+      equipe: 'Equipe'
+      rouge: 'Rouge'
+      jaune: 'Jaune'
+      bleu: 'Bleu'
+      noir: 'Noir'
+  commun:
+      titre: 'Serious game de gestion d''entreprise'
+      login: 'Login'
+      retour: 'retour'
+      se_deconnecter: 'Se déconnecter'
+      edit: 'Editer'
+      copier: 'Copier'
+      destroy: 'X'
+      create: 'Créer'
+      update: 'Sauvegarder'
+      apercu: 'Aperçu'
+      imprimer: 'Imprimer'
+      plus: '+'
+      moins: '-'
+      logout: 'logout'
+      mot_de_passe: 'Mot de passe'
+  donnee_programme:
+      categorie: 'Catégorie'
+      action: 'Action'
+      description: 'Description'
+      effet: 'Effet'
+      valeur: 'Valeur'
+      annee: 'Année'
+      an: 'An'
+      trimestre_T: 'T'
+      semaine_S: 'S'
+      trimestre: 'Trimestre'
+      trimestre_min: 'trimestre'
+      trimestre_min_plu: 'trimestres'
+      semaine: 'Semaine'
+      marche: 'Marché'
+      prix_max: 'Prix maximum'
+      prix_min: 'Prix minimum'
+      aucun_vente_sur_ce_marche: 'Aucune vente réalisée sur ce marché'
+      au_1000_unites: 'au 1''000 unités'
+    
+  accueil_controller:
+      accueil_views:
+          index_view: 
+            index: 'Accueil'
+            index_texte: 'Veuillez entrer le mot de passe de l''application'
+          accueil_view:
+            accueil: 'Accueil'
+            lien_parties: 'Parties'
+            lien_scenarios: 'Scénarios'
+      messages:
+          no_password: 'Vous n''avez pas entré de mot de passe !'
+          erreur_password: 'Le mot de passe entré n''est pas le bon !'
+
+  scenarios_controller:
+      scenarios_views:
+          index_view:
+            confirm_destroy: "Êtes vous sûr de vouloir supprimer le scénario '%{scenario}'"
+            index: 'Scenarios'
+            new: "Création d'un nouveau scénario"
+            liste_des_scenarios: 'Liste des scénarios'
+  gestion_scenario_controller:
+      gestion_scenario_views:
+          edit_view:
+            confirm_destroy: "Êtes vous sûr de vouloir supprimer '%{item}'"
+            sauvegarder: 'Sauvegarder scénario'
+            nom_scenario: 'Nom du scénario'
+            nombre_annee: 'Nombre d''année'
+            categorie_action: 'Actions'
+            categorie_evenement: 'Evénements'
+            general: 'Général'
+            marches: 'Marchés'
+            actions_et_evenements: 'Actions et événements'
+            temps_de_decision: 'Temps de décision'
+            quantites_possibles: 'Quantités possibles'
+            commandes: 'Commandes'
+            prix: 'Prix'
+            effort_commercial: 'Effort commercial'
+            livraison: 'Livraison'
+            paiement: 'Paiement'
+            concurrence_et_produits: 'Concurrence et produits'
+            qualite_concurrence: 'Qualité, concurrence'
+            taux_renouvellement_commandes: 'Taux renouvellement commandes'
+            quantite_de_base: 'Quantité de base'
+          message:
+              erreur_creation_scenario: 'Une erreur est survenue durant la création du scénario !'
+              reussite_creation_scenario: 'Création d''un scénario par défaut réussie !'
+              diminution_nb_annee: 'Pour éviter des pertes de données, il n''est pas possible de diminuer le nombre d''année !'
+              nom_deja_existant: 'Un scénario ayant le même nom existe déjà !'
+  edition_sensibilite_controller:
+      edition_sensibilite_views:
+          index_view:
+              index: 'Sensibilités'
+  edition_parametre_controller:
+      edition_parametre_views:
+          show_view:
+              annee: 'Année'
+              trimestre: 'Trimestre'
+  categories_a_e_controller:
+      categories_a_e_views:
+          index_view:
+              index_action: 'Catégories d''actions'
+              index_evenement: 'Catégories d''événements'
+              entrer_nom_categorie: 'Nouvelle Catégorie'
+              erreur_supression_categorie: 'Impossible de supprimer une catégorie contenant des éléments !'
+  listes_a_e_controller:
+      listes_a_e_views:
+          index_view:
+              index_action: '-remplacer par Listes des événements ou par Listes des actions-'
+              index_evenement: '-remplacer par Listes des événements ou par Listes des actions-'
+  edition_a_e_controller:
+      edition_a_e_views:
+          edit_view:
+              edit: '-remplacer par Edition d''un événement ou par Edition d''une action-'
+              nom_e : 'Evénements'
+              nom_a : 'Actions'
+              ajouter_effet: 'Ajouter effet'
+              duree_en_trimestre: 'Durée'
+
+  parties_controller:
+      menu:
+          animation_du_jeu: 'Animation du jeu'
+          equipe_action_commerciale: 'Actions commerciales'
+          annee: 'Année'
+          trimestre: 'T'
+          renouvellement_commandes: 'Renouvellement commandes'
+          historiques: 'Historiques'
+          parametres_partie: 'Paramètres partie'
+      parties_views:
+          index_view:
+            index: 'Parties'
+            liste_des_parties: 'Liste des parties'
+            confirm_destroy: "Êtes vous sûr de vouloir supprimer la partie '%{partie}'"
+          new_view:
+            new: "Création d'une nouvelle partie"
+            nom_de_la_partie: 'Nom de la partie'
+            choix_du_scenario: 'Choix du scénario'
+            nom_par_defaut: 'default_name'
+  gestion_partie_controller:
+      gestion_partie_views:
+          index_view:
+              index: '-remplacer par nom de la partie-'
+              annee: 'Année'
+              trimestre: 'Trimestre'
+              equipe_action_commerciale: 'Equipe - action commerciale'
+              etude_de_marche: 'Etude de marché'
+              evenement: 'Evénements'
+              action: 'Actions'
+              renouvellement_de_commande: 'Renouvellement de commande'
+              image_des_equipes: 'Image des équipes'
+              parametres_partie: 'Coefficients'
+              recapitulatif_action_commerciale: 'Récapitulatif action commerciale'
+              recapitulatif_des_equipes: 'Récapitulatif des équipes'
+              modifier_scenario: 'Paramètres Scénario'
+              pas_de_scenario: 'Aucun scénario existant, veuillez en créer un !'
+  renouvellement_de_commande_controller:
+      renouvellement_de_commande_views:
+          index_view:
+              index: 'Renouvellement de commande'
+              renouvellement_cmd: 'An. %{annee} Commande de %{unites} unités'
+              afficher_tout_annee_en_cours: 'Afficher tout pour l''année en cours'
+          impression:
+              renouvellement_cmd: 'Renouvellement de commande'
+              quantite: 'Quantité'
+              prix_au_mille: 'Prix au 1''000 unités'
+              prix_total: 'Prix total'
+  recapitulatif_equipes_controller:
+      recapitulatif_equipes_views:
+          index_view:
+              index: 'Récapitulatif des équipes'
+  parametres_partie_controller:
+      parametres_partie_views:
+          index_view:
+              index: 'Paramètres partie'
+              coefficient_quantite_marche: 'Coefficient quantité marché'
+              coefficient_prix: 'Coefficient prix'
+  images_equipes_controller:
+      images_equipes_views:
+          index_view:
+              index: 'Image des équipes'
+  evenement_controller:
+      evenement_views:
+          index_view:
+              index: 'Evénement'
+              tirer: 'Tirer'
+              accepter: 'Accepter'
+              accepter_et_imprimer: 'Valider'
+              cat: 'Catégorie d''événement'
+  etude_de_marche_controller:
+      etude_de_marche_views:
+          index_view:
+              index: 'Etude de marché'
+          apercu_view:
+              apercu: 'Aperçu'
+              etude_de_marche: 'Etude de marché pour l''année %{annee}'
+              quantites: 'Quantités'
+              marche_potentiel_une_annee: 'Marché potentiel pour l''AN %{annee}'
+              marche_potentiel_trois_an: 'Marché potentiel à 3 ans'
+              prix: 'Prix'
+              fourchette_de_prix: 'Fourchette de prix de vente'
+              fourchette_de_prix_details: 'de %{prixmin} à %{prixmax} au 1''000 unités'
+              prix_de_vente_moyen: 'Prix de vente moyen pratiqué'
+              habitude_du_marche: 'Habitudes du marché'
+              effort_commercial_necessaire: 'Effort commercial nécessaire'
+              delai_paiement_moyen: 'Délai paiement moyen'
+              delai_livraison_demande: 'Délai livraison moyen'
+              saisonnalite: 'Saisonnalité'
+              trimestre_T: 'T'
+              image_actuelle: 'Image actuelle'
+              image_actuelle_de_entreprise: 'Image actuelle de l''entreprise'
+              commentaire_image_moins4: 'très mauvaise'
+              commentaire_image_moins2: 'mauvaise'
+              commentaire_image_moins1: 'moyenne à mauvaise'
+              commentaire_image_neutre0: 'moyenne'
+              commentaire_image_plus1: 'moyenne à bonne'
+              commentaire_image_plus2: 'bonne'
+              commentaire_image_plus4: 'très bonne'
+              erreur_nombre_annee: 'Erreur ! Veuillez augmenter le nombre d''année du scénario de la partie !'
+  recapitulatif_action_commerciale_controller:
+      recapitulatif_action_commerciale_views:
+          index_view:
+              index: 'récapitulatif action commerciale'
+              ac: 'An%{annee} T%{trimestre}, %{marche}, %{unites} unités à %{prix_au_mille}, total: %{prix_total}, pub: %{pub}, prosp: %{prosp}'
+  actionn_controller:
+      actionn_views:
+          index_view:
+              index: 'Action'
+              description: 'Description'
+              resultat: 'Résultat'
+              accepter: 'Accepter'
+              accepter_et_imprimer: 'Valider'
+              cat: 'Catégorie'
+              act: 'Action'
+  action_commerciale_controller:
+      retour: 'admin'
+      action_commerciale_views:
+          timeout: "Vous n'avez plus de temps à disposition pour poursuivre votre action commerciale. Elle est annulée. Vous devez néanmoins prendre en considération les montants investis en publicité et prospection (voir bon de commande)"
+          timeout_sans: "Vous n'avez plus de temps à disposition pour poursuivre votre action commerciale."
+          index_view:
+              index: 'Récapitulatif action commerciale'
+              action_commerciale: 'Action commerciale'
+              animateur: 'Animateur'
+              retour: 'Retour'
+          proposition_1_ac:
+              detail: '-remplacer par info action commerciale-'
+              marche: 'Marché'
+              budget_commercial: 'Budget commercial'
+              prix: 'Prix'
+              proposer: 'Proposer'
+              publicite: 'Publicité'
+              prospection: 'Prospection'
+              prix_au_1000: 'Prix au 1''000'
+              delai_paiement: 'Délai de paiement'
+              erreur_formulaire: 'Un champ n''a pas été rempli correctement'
+              montant_pub_negatif: 'La publicité ne peut être négative'
+              montant_prosp_negatif: 'La prospection ne peut être négative'
+              montant_prix_zero: "Le prix ne peut être inférieur à 10 ni supérieur à 10'000"
+              montant_delai_negatif: 'Le délai accordé ne peut être négatif ni supérieur à 9'
+              champ_delai_non_rempli: 'Le champ délai n''a pas été rempli'
+              champ_prix_non_rempli: 'Le champ prix n''a pas été rempli'
+              champ_prosp_non_rempli: 'Le champ prospection n''a pas été rempli'
+              champ_pub_non_rempli: 'Le champ publicité n''a pas été rempli'
+              champ_marche_non_rempli: 'Le champ marché n''a pas été rempli'
+              parametre_inexistant: 'Vous essayez de jouer une année non-gérée par la partie, veuillez augmenter la durée du scénario de la partie depuis le menu de gestion de partie -> Modifier scénario'
+          proposition_2_ac:
+              texte_offre: 'Suite à votre offre, un client intéressé vous fait la proposition suivante :'
+              bon: 'Bon de commande'
+              client: 'Client'
+              quantite: 'Quantité'
+              prix: 'Prix'
+              prix_au_mille: 'Prix au 1''000'
+              prix_total: 'Prix total'
+              conditions: 'Conditions'
+              date_livraison: 'Date livraison'
+              date_paiement: 'Date paiement'
+              accepter: 'Accepter'
+              negocier: 'Negocier'
+              refuser: 'Refuser'
+              ancien_prix_et_date_paiement: 'Votre première proposition'
+              nouvelle_proposition: 'Nouvelle proposition'
+              
+  donnees_partie:
+      degre_d_innovation: 'degré d''innovation'
+      image_animateur: 'image animateur'
+      image_logicielle: 'image logicielle'
+      qualite_produit: 'qualité produit'
+      
+  default_action_evenement:
+      nom: 'default_nom'
+      description: 'default_description'
+  
+  default_scenario:
+      divers:
+          marche:
+              national: 'national'
+              international: 'international'
+              particulier: 'particulier'
+              entreprise: 'entreprise'
+          nouveau_effet:
+              nom: 'default_effet'
+      model_scenario:
+          default_scenario: 'default_scenario'
+      model_categorie_action:
+          qualite_produit_et_process: 'qualité produit et process'
+          innovation_produit: 'innovation produit'
+          amelioration_de_l_outil: 'amélioration de l''outil'
+          amelioration_de_l_organisation: 'amélioration de l''organisation'
+          ameliorations_des_conditions_de_travail: 'améliorations des conditions de travail'
+          formation_du_personnel: 'formation du personnel'
+      model_action:
+          qualite_produit_et_process_01_nom: 'recherche sur le design'
+          qualite_produit_et_process_01_description: 'augmente de 2 l''image produit pour 6 trimestres sur les marchés nationaux.'
+          qualite_produit_et_process_02_nom: 'projet majeur'
+          qualite_produit_et_process_02_description: 'augmente de 5 l''image produit pour un unique trimestre sur le marché national particulier.'
+          innovation_produit_01_nom: 'technologie révolutionnaire'
+          innovation_produit_01_description: 'Vous prenez une grande avance technologie sur vos concurrents, cela ne dure qu''un trimestre, mais votre image s''améliore sur tous les marchés.'
+          innovation_produit_02_nom: 'Partenariat avec une ONG'
+          innovation_produit_02_description: 'En concluant un partenariat avec une ONG, votre image auprès du grand public s''améliore durablement.'
+          amelioration_de_l_outil_01_nom: 'Intérimaires'
+          amelioration_de_l_outil_01_description: 'En engageant des intérimaires, vous gagnez 5000 crédits, mais votre image se dégrade pour une longue période.'
+          amelioration_de_l_outil_02_nom: 'Mise à jour technique'
+          amelioration_de_l_outil_02_description: 'En remplaçant vos plus anciennes machines, vous améliorez la qualité de vos produits de manière générale.'
+          amelioration_de_l_organisation_01_nom: 'Amélioration des processus entreprise'
+          amelioration_de_l_organisation_01_description: 'En engageant un processus améliorant les processus internes à l''entreprise, vous gagnez 2000 crédits.'
+          amelioration_de_l_organisation_02_nom: 'Refonte interne de l''entreprise'
+          amelioration_de_l_organisation_02_description: 'Vous ne pouvez pas jouer cette carte en cas d''action commerciale durant le même trimestre. En recréant la structure interne de l''entreprise, vous améliorez son fonctionnement et vous gagnez 4000 crédits.'
+          ameliorations_des_conditions_de_travail_01_nom: 'Primes'
+          ameliorations_des_conditions_de_travail_01_description: 'Vous payez 2000 crédits de prime, votre image augmente ainsi que l''efficacité de vos employés.'
+          formation_du_personnel_01_nom: 'Formation des vendeurs'
+          formation_du_personnel_01_description: 'En envoyant vos vendeurs en séminaire ce trimestre, vous ne pouvez rien vendre. Payez 1000 crédits pour les frais de séminaire. Les autres équipes décident d''espionner vos nouvelles techniques de vente, cela leur coûte 1000 crédits en détective privé.'
+      model_categorie_evenement:
+          technique: 'technique'
+          sociale: 'sociale'
+          organisationnel: 'organisationnel'
+          commerciale: 'commerciale'
+      model_evenement:
+          technique_01_nom: 'Contrôle surprise de l''inspection du travail'
+          technique_01_description: 'Quelques consignes de sécurité n''étaient pas respectées, vous avez une amende de 500.'
+          technique_02_nom: 'Incendie dans les entrepôts de stockage de produits finis pendant le week-end'
+          technique_02_description: 'Si vous avez du stock, 4000 unités sont perdues.'
+          sociale_01_nom: 'Augmentation des accidents du travail'
+          sociale_01_description: 'Votre politique QHSE est fragilisée et votre image se dégrade auprès des clients professionnels.'
+          sociale_02_nom: 'Les fluctuations d''activité provoquent de fréquentes modifications d''horaires de travail'
+          sociale_02_description: 'Fréquents arrêts de travail créant des retards de production. Capacité de production réduite de 1000 unités.'
+          organisationnel_01_nom: 'La maintenance est débordée'
+          organisationnel_01_description: 'Cela provoque des arrêts machines. Capacité de production réduite de 2000 unités sur le trimestre.'
+          organisationnel_02_nom: 'Une mauvaise coordination entre les services occasionnent des pertes de temps'
+          organisationnel_02_description: 'La production en est affectée. Capacité de production réduite de 1000 unités sur le trimestre.'
+          commerciale_01_nom: 'Grêve des dockers paralysant une partie de vos exportations'
+          commerciale_01_description: 'Votre prochaine livraison export est repoussée au trimestre suivant.'
+          commerciale_02_nom: 'Un de vos clients est en réglement judiciaire'
+          commerciale_02_description: 'Retard de 3 mois dans le réglement de votre dernière livraison.'
+      model_effet:
+          sociale_01_nom: 'image produit degradé de 2 pour 2 trimestres'
+          qualite_produit_et_process_01_nom: 'image produit amélioré de 2 pour 6 trimestres'
+          qualite_produit_et_process_02_nom: 'image produit amélioré de 5 pour 1 trimestre'
+          action_innovation_produit_nom: 'image produit amélioré de 3 pour 1 trimestres'
+          action_innovation_produit_02_nom: 'image produit amélioré de 1 pour 9 trimestres'
+          action_amelioration_de_l_outil_nom: 'image logicielle diminué de 2 pour 7 trimestres'
+          action_amelioration_de_l_outil_02_nom: 'image logicielle amélioré de 1 pour 3 trimestres'
+          action_ameliorations_des_conditions_de_travail_nom: 'image logicielle amélioré de 1 pour 3 trimestres'
+          action_ameliorations_des_conditions_de_travail_02_nom: 'qualité produit amélioré de 1 pour 3 trimestres'
+      model_parametre_annee:
+          temps_de_decision: 'temps de décision'
+      model_parametre_marche_annee:
+          cout_du_transport: 'coût du transport'
+          delai_de_livraison_moyen: 'délai de livraison moyen'
+          delai_de_paiement_moyen: 'délai de paiement moyen'
+          ecretage_surplus_pub_prosp: 'écretage surplus pub prosp'
+          marche_total_possible_annuel: 'marché total possible annuel'
+          prix_inferieur: 'prix inférieur'
+          prix_superieur: 'prix supérieur'
+          quantite_moyenne: 'quantité moyenne'
+          saturation_inferieur: 'saturation inférieur'
+          saturation_superieur: 'saturation supérieur'
+          sensibilite_pub_prospection: 'sensibilité pub/prospection'
+          sensibilite_concurrence: 'sensibilité concurrence'
+          sensibilite_delai_paiement: 'sensibilité délai paiement'
+          sensibilite_innovation_produit: 'sensibilité innovation produit'
+          sensibilite_prix: 'sensibilité prix'
+          sensibilite_memoire_pub_prosp: 'sensibilité mémoire pub/prosp'
+          sensibilite_qualite_produit: 'sensibilité qualité produit'
+          taux_alea: 'taux d''aléa'
+          taux_de_renouvellement_de_commandes: 'taux de renouvellement de commandes'
+          pourcent_pub_demandee: '% pub demandée'
+          pourcent_pub_prosp_moyen: '% pub/prosp moyen'
+      model_parametre_marche_annee_trimestre:
+          taux_de_saisonnalite: 'taux de saisonnalité'

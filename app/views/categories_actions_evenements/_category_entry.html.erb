@@ -1,0 +1,35 @@
+<tr id="<%= "cat_#{@categorie.id}" %>">
+                        <td>
+                        <span class="span_element_liste_un">
+
+			    <%= link_to helper_limiter_longueur_titre(@categorie.nom), scenario_actionevents_path(:scenario_id => @script.id, :cat_id => @categorie.id), :remote => true %>
+
+			</span>
+                        </td>
+                        <td>
+                        <span class="span_element_liste_deux">
+			 <%= if @est_une_action then 
+			   link_to image_tag("icone/edit.gif", :border => 0), edit_scenario_cat_action_path(:scenario_id => @script.id, :id => @categorie.id), :remote => true
+			 else 
+			   link_to image_tag("icone/edit.gif", :border => 0), edit_scenario_cat_event_path(:scenario_id => @script.id, :id => @categorie.id), :remote => true
+			 end %>
+
+
+			</span>
+                        </td>
+                        <td>
+                         <span class="span_element_liste_trois">
+			 <%= if @est_une_action then 
+			    form_tag(scenario_cat_action_path(:scenario_id => @script.id, :id => @categorie.id), :method => "delete", :remote => true) do
+                              image_submit_tag("icone/delete.gif", :border => 0)
+                            end
+			     else 
+			    form_tag(scenario_cat_event_path(:scenario_id => @script.id, :id => @categorie.id), :method => "delete", :remote => true) do
+                              image_submit_tag("icone/delete.gif", :border => 0)
+                            end
+			     end %>
+
+			 </span>
+                        </td>
+                    </tr>
+

@@ -1,0 +1,10 @@
+<div id="<%= "ae_#{@action_e.id}"%>" class="div_element_liste">
+     <span class="span_element_liste_gauche">
+	    <%= link_to helper_limiter_longueur_titre(@action_e.nom), edit_scenario_actionevent_path(:scenario_id => @script.id, :cat_id =>  @categorie.id, :id => @action_e.id), :remote => true %>
+     </span>
+     <span class="span_element_liste_droite">
+        <%= link_to image_tag('icone/delete.gif'), scenario_actionevent_path(:scenario_id => @script.id, :cat_id => @categorie.id, :id => @action_e.id), :method => :delete, :remote => true, :confirm => 
+	I18n.t('gestion_scenario_controller.gestion_scenario_views.edit_view.confirm_destroy', :item => @action_e.nom) %>
+     </span>
+</div>
+

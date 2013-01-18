@@ -1,0 +1,2 @@
+class ParametresPartieController < ApplicationController
+end

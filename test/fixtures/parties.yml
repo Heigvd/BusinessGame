@@ -1,0 +1,9 @@
+# Read about fixtures at http://ar.rubyonrails.org/classes/Fixtures.html
+
+one:
+  annee_en_cours: 1
+  trimestre_en_cours: 1
+
+two:
+  annee_en_cours: 1
+  trimestre_en_cours: 1

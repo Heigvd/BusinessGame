@@ -1,0 +1,13 @@
+<div class="div_edition_parametre">
+    <h3><%= @liste_parametre[0].nom %></h3>
+    <%= form_tag({:action => "update", :id => @liste_parametre[0].id}, :method => "put", :remote => true) do %>
+    <%= raw helper_afficher_tableau_parametre @liste_parametre, @script %>
+<% if @liste_parametre[0].class.name == "ParametreMarcheAnneeTrimestre" %>
+    <div class="div_submit_2">
+<% else %>
+    <div class="div_submit">
+<% end %>
+        <%= image_submit_tag('icone/update.gif') %>
+    </div>
+    <% end %>
+</div>

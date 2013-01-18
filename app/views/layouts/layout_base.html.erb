@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title><%= t('commun.titre') %></title>
+        <%= stylesheet_link_tag 'stylesheet' %>
+        <%= javascript_include_tag :defaults %>
+        <%= javascript_include_tag "title.js" %>
+        <%= csrf_meta_tag %>
+    </head>
+    <body>
+        <div class="div_body">
+            <div class="div_ombre_gauche">
+            </div>
+            <div class="div_ombre_droite">
+            </div>
+            <div class="div_ombre_haut">
+            </div>
+            <div class="div_ombre_bas">
+            </div>
+            <div class="div_coin_haut_gauche">
+            </div>
+            <div class="div_coin_haut_droite">
+            </div>
+            <div class="div_coin_bas_gauche">
+            </div>
+            <div class="div_coin_bas_droite">
+            </div>
+            <%= yield :content %>
+            <div id="div_loading_area" class="div_loading_area">
+            </div>
+            <% if flash[:error] %>
+            <div id="div_error" class="div_error">
+                <div id="div_flash" class="div_flash">
+                    <%= flash[:error] %>
+                </div>
+                <div id="div_fermer" class="div_fermer">
+                    <input id="input_fermer_notice_and_error" type="submit" onclick="cacher_div_notice_and_error()" value=<%= '' + t('commun.destroy') + '' %>>
+                <div class="div_fermer">
+            </div>
+            <% end %>
+            <% if flash[:notice] %>
+            <div id="div_notice" class="div_notice">
+                <div id="div_flash" class="div_flash">
+                    <%= flash[:notice] %>
+                </div>
+                <div id="div_fermer" class="div_fermer">
+                    <input id="input_fermer_notice_and_error" type="submit" onclick="cacher_div_notice_and_error()" value=<%= '' + t('commun.destroy') + '' %>>
+                </div>
+            </div>
+            <% end %>
+
+       <div id="error_overlay" class="overlay" style="display:none;">
+          <%= image_tag('icone/red.png') %>
+       </div>
+
+       <div id="valid_overlay" class="overlay" style="display:none;">
+          <%= image_tag('icone/accepted.png') %>
+       </div>
+        </div>
+
+    </body>
+</html>

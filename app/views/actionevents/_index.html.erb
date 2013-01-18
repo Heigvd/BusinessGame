@@ -1,0 +1,35 @@
+    <div class="div_categorie">
+        <div class="div_liste">
+            <div class="div_titre_liste">
+                <h1>
+		<% if @est_une_action %>
+                  <%= t('edition_a_e_controller.edition_a_e_views.edit_view.nom_a') %></h1>
+                  <div class="div_titre_categorie_a">
+                    <%= ' ' + helper_limiter_longueur(@categorie.nom, 24) %>
+                  </div>
+                <% else %>
+                  <%= t('edition_a_e_controller.edition_a_e_views.edit_view.nom_e') %>
+                  </h1>
+                  <div class="div_titre_categorie_e">
+                     <%= ' ' + helper_limiter_longueur(@categorie.nom, 16) %>
+                  </div>
+                <% end %>
+            </div>
+
+            <div class="category_list">
+
+		  <%= link_to image_tag('icone/new.gif'), new_scenario_actionevent_path(:scenario_id => @script.id, :cat_id =>  @categorie.id.to_s), :remote => true %>
+            <% for @action_e in @liste_action_evenement %>
+	      <%= render :partial => 'entry' %>
+            <% end %>
+	    </div>
+
+            <div class="div_element_liste">
+                <span class="span_element_liste_gauche">
+                </span>
+                <span class="span_element_liste_droite">
+		  <%= link_to image_tag('icone/new.gif'), new_scenario_actionevent_path(:scenario_id => @script.id, :cat_id =>  @categorie.id.to_s), :remote => true %>
+                </span>
+            </div>
+        </div>
+    </div>

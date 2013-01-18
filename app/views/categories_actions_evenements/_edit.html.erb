@@ -1,0 +1,17 @@
+<div class="div_categorie">
+        <div class="div_lien_bas">
+            <span class="span_element_liste_gauche">
+	      <% if @est_une_action %>
+	        <%= form_tag(scenario_cat_action_path(:scenario_id => @script.id, :id => @categorie.id), :method => "put", :remote => :true) do %>
+                  <%= text_field_tag(:nom, @categorie.nom, :size=>40) %></span>
+                  <span class="span_element_liste_droite"><%= image_submit_tag('icone/update.gif') %>
+                <% end %>
+	      <% else %>
+	        <%= form_tag(scenario_cat_event_path(:scenario_id => @script.id, :id => @categorie.id), :method => :put, :remote => :true) do %>
+                  <%= text_field_tag(:nom, @categorie.nom, :size=>40) %></span>
+                  <span class="span_element_liste_droite"><%= image_submit_tag('icone/update.gif') %>
+                <% end %>
+	      <% end %>
+	    </span>
+        </div>
+    </div>

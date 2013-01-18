@@ -1,0 +1,27 @@
+<%= form_tag( scenario_actionevent_path(:scenario_id => @script.id, :cat_id => @categorie.id, :id => @action_event.id), :method => :put, :remote => true) do %>
+    <table class="liste_effet">
+        <tr>
+	  <td>
+	    <% if @est_une_action %>
+                <%= t('edition_a_e_controller.edition_a_e_views.edit_view.nom_a') %>
+            <% else %>
+                <%= t('edition_a_e_controller.edition_a_e_views.edit_view.nom_e') %>
+            <% end %>
+
+	  </td>
+            <td><%= text_field_tag(:nom, @action_event.nom) %></td>
+	</tr>
+	<tr>
+	  <td><%= t('donnee_programme.categorie') %></td>
+          <td><%= raw helper_afficher_choix_categorie @script.id, @categorie %></td>
+	</tr>
+	<tr>
+	  <td><%= t('donnee_programme.description') %></td>
+	  <td><%= raw helper_text_area "description", @action_event.description, 50, 4 %></td>
+        </tr>
+     </table>
+
+     <%= render :partial => 'effects' %>
+
+    <%= image_submit_tag('icone/update.gif') %>
+<% end %>

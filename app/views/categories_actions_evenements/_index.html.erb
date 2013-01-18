@@ -1,0 +1,49 @@
+<div id="div_niveau_un">
+    <div class="div_categorie">
+        <div class="div_liste">
+            <div class="div_titre_liste">
+                <h1>
+		<% if @est_une_action %>
+                  <%= t('categories_a_e_controller.categories_a_e_views.index_view.index_action') %>
+                <% else %>
+                  <%= t('categories_a_e_controller.categories_a_e_views.index_view.index_evenement') %>
+                <% end %>
+		</h1>
+            </div>
+            <div class="div_element_liste, category_list" >
+                <table>
+                  <% for @categorie in @liste_categorie_a_e %>
+		    <%= render :partial => 'category_entry' %>
+                  <% end %>
+                </table>
+            </div>
+            <div class="div_lien_bas">
+                <span class="span_element_liste_gauche">
+
+                <% if @est_une_action then %>
+
+		  <%= form_tag(scenario_cat_actions_path(:scenario_id => @script.id), :method => :post, :remote => true) do %>
+                    <%= hidden_field_tag :est_une_action, @est_une_action %>
+                    <%= hidden_field_tag :script_id, @script.id %>
+                    <%= text_field_tag(:nom, t('categories_a_e_controller.categories_a_e_views.index_view.entrer_nom_categorie'), :size => 20) %></span>
+                <span class="span_element_liste_droite"><%= image_submit_tag('icone/new.gif') %>
+                    <% end %></span>
+	        <% else %>
+
+		  <%= form_tag(scenario_cat_events_path(:scenario_id => @script.id), :method => :post, :remote => true) do %>
+                    <%= hidden_field_tag :est_une_action, @est_une_action %>
+                    <%= hidden_field_tag :script_id, @script.id %>
+                    <%= text_field_tag(:nom, t('categories_a_e_controller.categories_a_e_views.index_view.entrer_nom_categorie'), :size => 20) %></span>
+                <span class="span_element_liste_droite"><%= image_submit_tag('icone/new.gif') %>
+                    <% end %></span>
+		<% end %>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div id="div_niveau_deux">
+</div>
+
+<div id="div_niveau_trois">
+</div>

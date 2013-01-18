@@ -1,0 +1,36 @@
+<div class="div_recapitulatif_ac">
+    <div class="div_contenu_r_ac">
+	<% for nom_equipe in [t('equipe.rouge'), t('equipe.jaune'), t('equipe.bleu'), t('equipe.noir')] do %>
+	    <div class="div_equipe_r_ac">
+	    <h3><%= nom_equipe %></h3>
+	    <% for annee in 1..@partie.annee_en_cours do %>
+	        <div class="div_equipe_r_ac_liens">
+		  <table>
+		  <% liste_ac = HistoriqueActionCommerciale.rendre_action_commerciale_annee_en_cours @partie, annee, nom_equipe %>
+		  <% for ac in liste_ac do %>
+		    <tr>
+		      <% marche = ac.marche %>
+                      <% nom_marche = helper_rend_acronyme_marche marche %>
+		      <td>
+		          <% if ac.annee == @partie.annee_en_cours and ac.trimestre == @partie.trimestre_en_cours then %>
+                              <b><%= t('recapitulatif_action_commerciale_controller.recapitulatif_action_commerciale_views.index_view.ac', :annee => ac.annee.to_s, :trimestre => ac.trimestre.to_s, :delai_trimestre => ac.delai_de_paiement, :marche => nom_marche, :unites => helper_ajouter_guillement_millier(ac.quantite).to_s, :prix_au_mille => (ac.prix_unitaire * 1000).to_i.to_s, :prix_total => helper_ajouter_guillement_millier((ac.quantite * ac.prix_unitaire).to_i).to_s, :pub => ac.publicite.to_s, :prosp => ac.prospection.to_s) %></b>
+     		               <%# on ajoute un bouton accepter, qui permet d'enregistrer le r. de c. comme action commerciale %>
+                               <%# ou pas => en ne gerant pas ca, on rajoute des quantites supplementaires hors-marche, mais on gagne en simplicite au niveau du programme %>
+                          <% else %>
+                               <%# sinon on l'affiche normalement %>
+                              <%= t('recapitulatif_action_commerciale_controller.recapitulatif_action_commerciale_views.index_view.ac', :annee => ac.annee.to_s, :trimestre => ac.trimestre.to_s, :delai_trimestre => ac.delai_de_paiement, :marche => nom_marche, :unites => helper_ajouter_guillement_millier(ac.quantite).to_s, :prix_au_mille => (ac.prix_unitaire * 1000).to_i.to_s, :prix_total => helper_ajouter_guillement_millier((ac.quantite * ac.prix_unitaire).to_i).to_s, :pub => ac.publicite.to_s, :prosp => ac.prospection.to_s) %>
+			  <% end %>
+		      </td>
+		      <td>
+		        <%= link_to image_tag("icone/delete.gif", :border => 0), partie_recapitulatif_action_commerciale_path(:partie_id => @partie.id, :id => ac.id), :method => :delete, :remote => true %>
+		        <%= link_to image_tag("icone/print.svg", :size => "24x24", :border => 0), print_partie_action_commerciale_path(:partie_id => @partie.id, :id => ac.id), :target => :blank %>
+		      </td>
+		    </tr>
+		  <% end %>
+		  </table>
+		</div>
+	    <% end %>
+	    </div>
+	<% end %>
+    </div>
+</div>

@@ -1,0 +1,20 @@
+<div class="div_actionn">
+    <div class="div_equipes_actionn">
+            <%= raw helper_liens_equipe_vertical "c_action", "", @partie.id, @equipe %>
+        </div>
+
+    <div class="div_categorie_actionn">
+            <% if @categorie.nil? %>
+            <%= raw helper_liens_categorie_action "actionn", "", @partie.id, @equipe, @liste_categorie_action, "" %>
+            <% else %>
+            <%= raw helper_liens_categorie_action "actionn", "", @partie.id, @equipe, @liste_categorie_action, @categorie.nom %>
+            <% end %>
+        </div>
+
+    <div id="div_affichage_actionn">
+        </div>
+</div>
+
+
+<div id="div_affichage_texte_actionn">
+</div>

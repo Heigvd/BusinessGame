@@ -1,0 +1,2 @@
+module Parties::ParametresPartieHelper
+end

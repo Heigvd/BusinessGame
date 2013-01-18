@@ -1,0 +1,16 @@
+<div class="div_images_equipes">
+    <div class="div_equipes">
+        <%= raw helper_liens_equipe "images_equipes", "", @partie.id, @equipe %>
+    </div>
+    <div class="div_hr">
+        <hr />
+    </div>
+    <%= form_tag(partie_images_equipes_path(:partie_id => @partie.id, :equipe => @equipe), :method => "put", :remote => true) do %>
+      <div class="div_tableau">
+        <%= raw helper_afficher_tableau_images_equipes @partie, @equipe %>
+      </div>
+      <div class="div_submit">
+        <%= image_submit_tag('icone/update.gif') %>
+      </div>
+    <% end %>
+</div>

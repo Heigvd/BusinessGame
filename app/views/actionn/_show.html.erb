@@ -1,0 +1,23 @@
+<div class="div_affichage_texte_action_titre">
+     <h3><p><%= if @pdf == false then raw helper_rendre_nom_equipe_avec_css @equipe else t("equipe.#{@equipe}") end%></p>
+        <p class="p_actionn_categorie_nom">
+            <%= t('actionn_controller.actionn_views.index_view.cat') %>: <%= raw helper_limiter_longueur_titre_menu(@categorie.nom) %>
+        </p>
+        <p class="p_actionn_action_nom">
+            <%= t('actionn_controller.actionn_views.index_view.act') %>: <%= raw helper_limiter_longueur_titre_menu(@action.nom) %>
+        </p>
+    </h3>
+</div>
+<div class="div_affichage_texte_action_description">
+    <b><%= t('actionn_controller.actionn_views.index_view.resultat') %> : </b>
+    <br />
+    <%= @action.description %>
+</div>
+
+<% if @pdf == false %>
+    <div class="div_affichage_texte_action_liens">
+        <%# link_to t('actionn_controller.actionn_views.index_view.accepter'),  partie_c_action_actionn_valider_path(:partie_id => @partie.id, :c_action_id => @categorie.id, :actionn_id => @action.id, :equipe => @equipe), :remote => true %>
+        <%= link_to t('actionn_controller.actionn_views.index_view.accepter_et_imprimer'), partie_c_action_actionn_valider_imprimer_path(:partie_id => @partie.id, :c_action_id => @categorie.id, :actionn_id => @action.id, :equipe => @equipe), :oncomplete => "cacherLoading", :target => "_blank" %>
+    </div>
+<% end %>
+

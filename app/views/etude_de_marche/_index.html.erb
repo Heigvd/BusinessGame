@@ -1,0 +1,11 @@
+<div class="div_etude_de_marche">
+  <%= form_tag(apercu_partie_etude_de_marche_index_path(:partie_id => @partie.id), :method => :post, :target => "_blank") do %>
+    <div class="div_contenu_etude_de_marche">
+        <input name="id" type="hidden" value=<%= @partie.id.to_s %>>
+        <%= raw helper_afficher_tableau_etude_de_marche @partie.id, @liste_equipe_marche_coche %>
+    </div>
+    <div class="div_icone_pdf">
+        <%= submit_tag(t('commun.apercu'), :class => "bouton", :oncomplete => "cacherLoading") %>
+    </div>
+  <% end %>
+</div>

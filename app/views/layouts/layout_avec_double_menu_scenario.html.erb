@@ -1,0 +1,10 @@
+<% content_for :content do %>
+<%= render :partial => 'layouts/menu_scenario' %>
+<div class="div_contenu">
+    <%= render :partial => 'layouts/menu_secondaire_scenario' %>
+    <div id="div_contenu_gestion_scenario">
+        <%= yield %>
+    </div>
+</div>
+<% end %>
+<%= render :file => 'layouts/layout_base' %>

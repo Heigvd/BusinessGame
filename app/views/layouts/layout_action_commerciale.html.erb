@@ -1,0 +1,10 @@
+<% content_for :content do %>
+<%= render :partial => 'layouts/menu_action_commerciale' %>
+<div class="div_contenu_ac">
+    <%= yield %>
+</div>
+<% end %>
+<%= render :file => 'layouts/layout_base' %>
+
+<div id="locker" style="display : none;">
+</div>

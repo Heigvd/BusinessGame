@@ -1,0 +1,57 @@
+body {
+ center;
+}
+
+tr.vspace {
+  height : 60px;
+}
+
+div.div_apercu_pdf {
+  width : 600px;
+}
+
+table {
+  width : 600px;
+}
+
+.p_rouge, .p_Rouge {
+    background-color: red;
+    width: 100px;
+    text-align: center;
+    text-transform : capitalize;
+    font-size: 16pt;
+}
+.p_jaune, .p_Jaune {
+    background-color: yellow;
+    width: 100px;
+    text-align: center;
+    text-transform : capitalize;
+    font-size: 16pt;
+}
+.p_bleu, .p_Bleu {
+    background-color: blue;
+    width: 100px;
+    text-align: center;
+    text-transform : capitalize;
+    font-size: 16pt;
+    color: white;
+}
+.p_noir, .p_Noir {
+    background-color: black;
+    width: 100px;
+    text-align: center;
+    text-transform : capitalize;
+    font-size: 16pt;
+    color: white;
+}
+
+.pagebreak {
+ 	display:block; 
+	page-break-before:always; 
+}
+
+div#footer {
+  width: 100%;
+  position: fixed;
+  bottom:0px;
+}

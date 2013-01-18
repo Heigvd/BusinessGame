@@ -1,0 +1,20 @@
+<div class="div_menu_ac">
+    <div class="div_lien_menu_ac">
+        <div id="div_lien_menu_lien">
+            <h1><%= t('action_commerciale_controller.action_commerciale_views.index_view.action_commerciale') %></h1>
+        </div>
+        <div class="div_eventuel_equipe"><h3><%= raw helper_afficher_eventuel_equipe_ac @equipe %></h3></div>
+    </div>
+    <div class="div_titre_menu_ac">
+        <div class="div_titre_menu_ombre_bas">
+            <div id="div_titre_menu_titre">
+                <h3><%= raw helper_afficher_an_trimestre_sans_liens @partie %></h3>
+            </div>
+            <!--<div class="div_titre_menu_lien_animateur">
+                <%= link_to t('action_commerciale_controller.action_commerciale_views.index_view.retour'), :controller => "action_commerciale", :action => "index_ac", :id => @partie.id %>
+            </div>-->
+        </div>
+    </div>
+
+
+</div>

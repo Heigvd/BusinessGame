@@ -1,0 +1,36 @@
+<div id="div_evenement">
+    <div class="div_tableau_evenement">
+        <%#= raw helper_creer_tableau_evenement @partie.id %>
+	<table>
+	  <tr>
+	    <th></th>
+              <% for color in ['rouge', 'jaune', 'bleu', 'noir'] do %>
+	        <th>
+		  <span><%= t("equipe.#{color}") %></span>
+		</th>
+	      <% end %>
+	  </tr>
+
+          <% liste_categorie = CategorieActionEvenement.where :script_id => @partie.id, :est_une_action => false %>
+	  <% for categorie in liste_categorie do %>
+	  <% empty = (categorie.action_evenements.size == 0) %>
+	    <tr>
+	      <td><%= categorie.nom %></td>
+
+              <% for color in ['rouge', 'jaune', 'bleu', 'noir'] do %>
+                <td>
+		   <% unless empty then %>
+                     <%= link_to t('evenement_controller.evenement_views.index_view.tirer'), partie_evenement_tirer_path(:partie_id => @partie.id, :evenement_id => categorie.id, :equipe => t("equipe.#{color}")), :remote => true %>
+		   <% else %>
+		     <em><%= t('evenement_controller.evenement_views.index_view.tirer')%></em>
+		   <% end %>
+		</td>
+          <% end %>
+
+	    </tr>
+	  <% end %>
+	</table>
+    </div>
+    <div id="div_afficher_evenement">
+    </div>
+</div>

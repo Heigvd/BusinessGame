@@ -1,0 +1,33 @@
+<div class="div_parties">
+    <div class="div_lien_bas">
+        <%= link_to t('parties_controller.parties_views.new_view.new'), new_partie_path %>
+    </div>
+    <div class="div_liste">
+        <div class="div_titre_liste">
+            <h1>
+                <%= t('parties_controller.parties_views.index_view.liste_des_parties') %>
+            </h1>
+        </div>
+        <div class="div_espace_liste">
+        </div>
+        <% for partie in @liste_partie do %>
+            <div class="div_element_liste">
+                <div class="div_element_liste_texte">
+                    <span class="span_element_liste_texte">
+                        <%= helper_limiter_longueur_titre(partie.nom) %>
+                    </span>
+                </div>
+                <div class="div_element_liste_edit">
+                    <span class="span_element_liste_texte">
+                        <%= link_to image_tag("icone/play.gif", :border => 0), edit_partie_path(partie.id) %>
+                    </span>
+                </div>
+                <div class="div_element_liste_delete">
+                    <span class="span_element_liste_texte">
+		        <%= link_to image_tag("icone/delete.gif", :border => 0), partie_path(partie.id), :method => "delete", :confirm => I18n.t('parties_controller.parties_views.index_view.confirm_destroy', :partie => partie.nom) %>
+                    </span>
+                </div>
+            </div>
+        <% end %>
+    </div>
+</div>

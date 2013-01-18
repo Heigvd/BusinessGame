@@ -1,0 +1,13 @@
+# Read about fixtures at http://ar.rubyonrails.org/classes/Fixtures.html
+
+one:
+  equipe: MyString
+  annee: 1
+  trimestre: 1
+  valeur: 1
+
+two:
+  equipe: MyString
+  annee: 1
+  trimestre: 1
+  valeur: 1

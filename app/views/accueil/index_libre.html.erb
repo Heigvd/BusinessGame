@@ -1,0 +1,9 @@
+<span class="span_index_libre">
+    <h1><%= t('accueil_controller.accueil_views.index_view.index') %></h1>
+    <%= t('accueil_controller.accueil_views.index_view.index_texte') %>
+    <%= form_tag(:controller => "accueil", :action => "login") do %>
+    <%= label_tag(:password, t('commun.mot_de_passe')) %>
+    <%= password_field_tag(:password) %>
+    <%= submit_tag(t('commun.login')) %>
+    <% end %>
+</span>

@@ -1,0 +1,2 @@
+module Parties::RecapitulatifEquipesHelper
+end

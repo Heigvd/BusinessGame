@@ -1,0 +1,28 @@
+<div class="div_parametres_partie">
+    <table>
+        <%= form_tag({:action => "update", :id => @partie.id}, :method => "put") do %>
+            <tr>
+                <td>
+                    <%= t('parametres_partie_controller.parametres_partie_views.index_view.coefficient_quantite_marche') %>
+                </td>
+                <td>
+                    <%= text_field_tag(:coef_quantite, @partie.coefficient_quantite_marche) %>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <%= t('parametres_partie_controller.parametres_partie_views.index_view.coefficient_prix') %>
+                </td>
+                <td>
+                    <%= text_field_tag(:coef_prix, @partie.coefficient_prix) %>
+                <td>
+            </tr>
+            <tr>
+                <td></td>
+                <td>
+                    <%= image_submit_tag('icone/update.gif') %>
+                </td>
+            </tr>
+        <% end %>
+    </table>
+</div>

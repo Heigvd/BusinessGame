@@ -1,0 +1,29 @@
+<div class="div_gestion_scenario">
+    <div class="div_liste">
+        <script>
+	   updateTitle("<%= @script.nom %>");
+	</script>
+        <%= form_tag(scenario_path(@script.id), {:method => :put, :remote => true}) do %>
+        <h3><%= t('gestion_scenario_controller.gestion_scenario_views.edit_view.general') %></h3>
+        <div class="div_element_liste">
+            <span class="span_element_liste_gauche"> <%= t('gestion_scenario_controller.gestion_scenario_views.edit_view.nom_scenario') %></span>
+            <span class="span_element_liste_droite"> <%= text_field_tag(:nom, @script.nom) %></span>
+        </div>
+
+        <!-- commentaire: ce qui suit permet de changer le nombre d'annee d'un scenario ou d'une partie
+        <div class="div_element_liste">
+            <span class="span_element_liste_gauche"> <%= t('gestion_scenario_controller.gestion_scenario_views.edit_view.nombre_annee') %></span>
+            <span class="span_element_liste_droite"> <%= select_tag(:nb_annee, options_for_select([['3', 3], ['4', 4]], @script.nombre_annee)) %></span>
+        </div> -->
+
+
+        <div class="div_element_parametre">
+            <h3><%= @liste_parametre[0].nom %></h3>
+            <%= raw helper_afficher_tableau_parametre @liste_parametre, @script %>
+        </div>
+        <div class="div_element_update">
+            <%= image_submit_tag('icone/update.gif') %>
+        </div>
+        <% end %>
+    </div>
+</div>

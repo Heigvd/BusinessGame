@@ -1,0 +1,19 @@
+<!--<!DOCTYPE html>
+<html>
+    <head>
+        <title><%= t('commun.titre') %></title>
+        <%= stylesheet_link_tag("pdf", :media => :all) %>
+        <%= javascript_include_tag :defaults %>
+        <%= csrf_meta_tag %>
+    </head>
+    <body class="pdf">
+        <div class="div_body">
+            <%= yield %>
+        </div>
+	<div id="footer">
+	  <hr />
+	  Ordineco <%= I18n.l(Time.now) + ' - ' + I18n.l(Time.now, :format => :heure_minute) %>
+	</div>
+    </body>
+</html>-->
+<%= render :file => 'layouts/_layout_pdf' %>

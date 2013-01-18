@@ -1,0 +1,16 @@
+<div id="div_action_commerciale">
+    <div class="div_lien_page_index">
+        <% for color in ['rouge', 'jaune', 'bleu', 'noir'] do %>
+            <%= link_to(t("equipe.#{color}"), proposition_1_ac_partie_action_commerciale_index_path(:partie_id => @partie.id, :equipe => t("equipe.#{color}")), {:class => "bouton_#{color}"}) %>
+	<% end %>
+    </div>
+
+    <div class="div_mode_animateur">
+        <span class="span_mode_animateur">
+            <%= form_tag({:controller => "action_commerciale", :action => "goto_animateur", :id => @partie.id}) do %>
+                <%= label_tag(:password, t('action_commerciale_controller.retour')) %>
+                <%= password_field_tag(:password, '', :size => 15) %>
+                <%= submit_tag(t('commun.retour'), :class => "bouton_ac") %>
+            <% end %></span>
+    </div>
+</div>

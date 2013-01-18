@@ -1,0 +1,85 @@
+<div class="div_menu_gestion_scenario">
+    <div class="div_menu_gestion_scenario_fond">
+        <div class="div_menu_gestion_scenario_general">
+            <span class="span_element_liste_texte">
+                <h3><%= link_to t('gestion_scenario_controller.gestion_scenario_views.edit_view.general'), edit_scenario_path(@script.id), :remote => true  %></h3>
+            </span>
+            <hr class="hr_blanc" />
+        </div>
+        <div id="div_menu_gestion_scenario_marche" class="div_menu_gestion_scenario_marche">
+            <h3><%= t('gestion_scenario_controller.gestion_scenario_views.edit_view.marches') %></h3>
+            <h4><%= t('gestion_scenario_controller.gestion_scenario_views.edit_view.quantites_possibles') %></h4>
+            <%= raw helper_rendre_parametre(t('default_scenario.model_parametre_marche_annee.marche_total_possible_annuel'), @script.id) %>
+            <br />
+            <%= raw helper_rendre_parametre t('default_scenario.model_parametre_marche_annee.saturation_inferieur'), @script.id %>
+            <br />
+            <%= raw helper_rendre_parametre t('default_scenario.model_parametre_marche_annee.saturation_superieur'), @script.id %>
+            <br />
+            <%= raw helper_rendre_parametre t('default_scenario.model_parametre_marche_annee_trimestre.taux_de_saisonnalite'), @script.id %>
+            <br />
+            <h4><%= t('gestion_scenario_controller.gestion_scenario_views.edit_view.prix') %></h4>
+            <%= raw helper_rendre_parametre t('default_scenario.model_parametre_marche_annee.prix_inferieur'), @script.id %>
+            <br />
+            <%= raw helper_rendre_parametre t('default_scenario.model_parametre_marche_annee.prix_superieur'), @script.id %>
+            <br />
+            <%= raw helper_rendre_parametre t('default_scenario.model_parametre_marche_annee.sensibilite_prix'), @script.id %>
+            <br />
+            <h4><%= t('gestion_scenario_controller.gestion_scenario_views.edit_view.effort_commercial') %></h4>
+            <%= raw helper_rendre_parametre t('default_scenario.model_parametre_marche_annee.pourcent_pub_prosp_moyen'), @script.id %>
+            <br />
+            <%= raw helper_rendre_parametre t('default_scenario.model_parametre_marche_annee.pourcent_pub_demandee'), @script.id %>
+            <br />
+            <%= raw helper_rendre_parametre t('default_scenario.model_parametre_marche_annee.ecretage_surplus_pub_prosp'), @script.id %>
+            <br />
+            <%= raw helper_rendre_parametre t('default_scenario.model_parametre_marche_annee.sensibilite_pub_prospection'), @script.id %>
+            <br />
+            <%= raw helper_rendre_parametre t('default_scenario.model_parametre_marche_annee.sensibilite_memoire_pub_prosp'), @script.id %>
+            <br />
+            <h4><%= t('gestion_scenario_controller.gestion_scenario_views.edit_view.concurrence_et_produits') %></h4>
+            <%= raw helper_rendre_parametre t('default_scenario.model_parametre_marche_annee.sensibilite_concurrence'), @script.id %>
+            <br />
+            <%= raw helper_rendre_parametre t('default_scenario.model_parametre_marche_annee.sensibilite_innovation_produit'), @script.id %>
+            <br />
+            <%= raw helper_rendre_parametre t('default_scenario.model_parametre_marche_annee.sensibilite_qualite_produit'), @script.id %>
+            <br />
+            <hr class="hr_blanc" />
+            <h3 class="cliquable" onclick="montrer_div_menu_gestion_scenario_qualite_concurrence()"><%= t('gestion_scenario_controller.gestion_scenario_views.edit_view.commandes') %></h3>
+            <hr class="hr_blanc" />
+            <h3 class="cliquable" onclick="montrer_div_menu_gestion_scenario_action_evenements()"><%= t('gestion_scenario_controller.gestion_scenario_views.edit_view.actions_et_evenements') %></h3>
+        </div>
+        <div id="div_menu_gestion_scenario_qualite_concurrence" class="div_menu_gestion_scenario_qualite_concurrence">
+            <h3 class="cliquable" onclick="montrer_div_menu_gestion_scenario_marche()"><%= t('gestion_scenario_controller.gestion_scenario_views.edit_view.marches') %></h3>
+            <hr class="hr_blanc" />
+            <h3><%= t('gestion_scenario_controller.gestion_scenario_views.edit_view.commandes') %></h3>
+            <h4><%= t('gestion_scenario_controller.gestion_scenario_views.edit_view.quantite_de_base') %></h4>
+            <%= raw helper_rendre_parametre t('default_scenario.model_parametre_marche_annee.quantite_moyenne'), @script.id %>
+            <br />
+            <%= raw helper_rendre_parametre t('default_scenario.model_parametre_marche_annee.taux_alea'), @script.id %>
+            <br />
+            <%= raw helper_rendre_parametre t('default_scenario.model_parametre_marche_annee.taux_de_renouvellement_de_commandes'), @script.id %>
+            <br />
+            <h4><%= t('gestion_scenario_controller.gestion_scenario_views.edit_view.livraison') %></h4>
+            <%= raw helper_rendre_parametre t('default_scenario.model_parametre_marche_annee.cout_du_transport'), @script.id %>
+            <br />
+            <%= raw helper_rendre_parametre t('default_scenario.model_parametre_marche_annee.delai_de_livraison_moyen'), @script.id %>
+            <br />
+            <h4><%= t('gestion_scenario_controller.gestion_scenario_views.edit_view.paiement') %></h4>
+            <%= raw helper_rendre_parametre t('default_scenario.model_parametre_marche_annee.delai_de_paiement_moyen'), @script.id %>
+            <br />
+            <%= raw helper_rendre_parametre t('default_scenario.model_parametre_marche_annee.sensibilite_delai_paiement'), @script.id %>
+            <br />
+            <hr class="hr_blanc" />
+            <h3 class="cliquable" onclick="montrer_div_menu_gestion_scenario_action_evenements()"><%= t('gestion_scenario_controller.gestion_scenario_views.edit_view.actions_et_evenements') %></h3>
+        </div>
+        <div id="div_menu_gestion_scenario_action_evenement" class="div_menu_gestion_scenario_action_evenement">
+            <h3 class="cliquable" onclick="montrer_div_menu_gestion_scenario_marche()"><%= t('gestion_scenario_controller.gestion_scenario_views.edit_view.marches') %></h3>
+            <hr class="hr_blanc" />
+            <h3 class="cliquable" onclick="montrer_div_menu_gestion_scenario_qualite_concurrence()"><%= t('gestion_scenario_controller.gestion_scenario_views.edit_view.commandes') %></h3>
+            <hr class="hr_blanc" />
+            <h3><%= t('gestion_scenario_controller.gestion_scenario_views.edit_view.actions_et_evenements') %></h3>
+            <span class="span_element_liste"><%= link_to t('gestion_scenario_controller.gestion_scenario_views.edit_view.categorie_action'), scenario_cat_actions_path(:scenario_id => @script.id), :remote => true %></span>
+            <br />
+            <span class="span_element_liste"><%= link_to t('gestion_scenario_controller.gestion_scenario_views.edit_view.categorie_evenement'), scenario_cat_events_path(:scenario_id => @script.id), :remote => true %></span>
+        </div>
+    </div>
+</div>

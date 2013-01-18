@@ -1,0 +1,125 @@
+<div class="div_apercu_pdf">
+   <table>
+       <tr>
+         <td>
+	   <h1><%= @action_commerciale.nom_equipe %></h1>
+	 </td>
+	 <td>
+	   <!--<p class="element_tout_a_droite">-->
+	   <%= t('donnee_programme.an') %> <%= @action_commerciale.annee %> / <%= t('donnee_programme.semaine') %> <%= ((@action_commerciale.trimestre.to_i - 1) * 12) %> <!--</p>-->
+	 </td>
+       </tr>
+       <tr>
+         <td>
+		<h2><%= t('action_commerciale_controller.action_commerciale_views.proposition_2_ac.bon') %></h2>
+	 </td>
+       <tr>
+   </table>
+
+
+   <hr />
+
+   <table>
+       <tr class="vspace" /> 
+     <tr>
+       <td><%= t('donnee_programme.marche') %> :</td>
+       <td><b>
+            <%= @action_commerciale.marche.marche_zone.capitalize %>
+	    <%= @action_commerciale.marche.marche_clientele.capitalize %>
+	    </b>
+       </td>
+     </tr>
+
+       <tr class="vspace" /> 
+
+      <tr>
+         <td>
+	    <%= t('action_commerciale_controller.action_commerciale_views.proposition_2_ac.quantite') %> :
+	 </td>
+	 <td><b>
+	     <%= @action_commerciale.quantite %>
+	 </b></td>
+      </tr>
+       <tr>
+         <td>
+	     <%= t('action_commerciale_controller.action_commerciale_views.proposition_2_ac.prix_au_mille') %> :
+	 </td>
+	 <td>
+	     <%= (@action_commerciale.prix_unitaire*1000).to_i  %>
+	 </td>
+       </tr>
+       <tr>
+         <td>
+	    <%= t('action_commerciale_controller.action_commerciale_views.proposition_2_ac.prix_total') %> :
+	 </td>
+	 <td><b>
+	     <% prix_total = (((@action_commerciale.prix_unitaire * 1000).to_i * @action_commerciale.quantite) / 1000).to_i %>
+	     <%= prix_total %>
+	 <b></td>
+       </tr>
+
+       <tr class="vspace" /> 
+
+       <tr>
+       <td><u><i>Frais:</i></u></td>
+       </tr>
+
+       <tr>
+         <td>
+	    <%= t('action_commerciale_controller.action_commerciale_views.proposition_1_ac.publicite') %> :
+	 </td>
+	 <td>
+	    <%= @action_commerciale.publicite %>
+	 </td>
+	 </tr>
+	 <tr>
+         <td>
+	    <%= t('action_commerciale_controller.action_commerciale_views.proposition_1_ac.prospection') %> :
+	 </td>
+	 <td>
+	    <%= @action_commerciale.prospection %>
+	 </td>
+       </tr>
+
+
+       <tr>
+	    <% cout_par_1000 = ParametreMarcheAnnee.where :nom => t('default_scenario.model_parametre_marche_annee.cout_du_transport'), :annee => @action_commerciale.annee, :marche_id => @action_commerciale.marche.id %>
+         <td>
+	    <%= t('default_scenario.model_parametre_marche_annee.cout_du_transport').capitalize %> :
+	 </td>
+	 <td>
+	    <%= @action_commerciale.quantite/1000 * cout_par_1000[0].valeur %>
+	 </td>
+       </tr>
+
+       <tr class="vspace">
+         <td colspan="2"><hr /></td>
+       </tr>
+
+
+       <tr>
+         <td>
+	    <%= t('action_commerciale_controller.action_commerciale_views.proposition_2_ac.date_livraison') %> :
+	 </td>
+	 <td>
+	    <%= raw helper_afficher_an_trimestre_ac @partie, @action_commerciale.delai_de_livraison %>
+	     &nbsp; &nbsp;(<%= @action_commerciale.quantite %>)
+	 </td>
+       </tr>
+
+       <tr class="vspace" />
+       <tr class="vspace" />
+       <tr>
+         <td>
+	    <%= t('action_commerciale_controller.action_commerciale_views.proposition_2_ac.date_paiement') %> :
+	 </td>
+	 <td>
+	    <%= raw helper_afficher_an_trimestre_ac @partie, (@action_commerciale.delai_de_paiement + @action_commerciale.delai_de_livraison)  %>
+	     &nbsp; &nbsp;(<%= (prix_total).to_i %>)
+	 </td>
+       </tr>
+
+       <tr class="vspace" />
+       <tr class="vspace" />
+   </table>
+</div>

@@ -1,0 +1,21 @@
+<div class="div_menu">
+    <div class="div_lien_menu">
+        <div id="div_lien_menu_lien">
+            <span class="span_white">
+	    <%= link_to t('accueil_controller.accueil_views.accueil_view.lien_scenarios'), scenarios_path() %> :: 
+
+	    <%= link_to t('accueil_controller.accueil_views.accueil_view.lien_parties'), parties_path(), :class => 'selected' %>
+	    </span> 
+        </div>
+        <div class="div_se_deconnecter">
+	    <%= link_to image_tag("icone/logout.gif", :border => 0), se_deconnecter_accueil_index_path()%>
+        </div>
+    </div>
+    <div class="div_titre_menu_partie">
+        <div class="div_titre_menu_ombre_bas">
+            <div id="div_titre_menu_titre">
+                <h1><%= t('parties_controller.parties_views.index_view.liste_des_parties') %></h1>
+            </div>
+        </div>
+    </div>
+</div>

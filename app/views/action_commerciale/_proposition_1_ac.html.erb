@@ -1,0 +1,31 @@
+<%= flash[:error] %>
+
+<%= flash[:error] = nil %>
+
+<%= form_tag(proposition_2_ac_partie_action_commerciale_index_path(:partie_id => @partie.id, :equipe => @equipe), :remote => true) do %>
+    <div class="ac_marche">
+        <span class="span_ac_marche">
+            <b><%= t('action_commerciale_controller.action_commerciale_views.proposition_1_ac.marche') %></b>
+            <span class="span_ac_marche_liste"><%= raw helper_afficher_lien_marche_ac @partie, @equipe %></span>
+        </span>
+    </div>
+    <div class="ac_budget_commercial">
+        <span class="span_ac_budget_commercial">
+            <b><%= t('action_commerciale_controller.action_commerciale_views.proposition_1_ac.budget_commercial') %></b>
+            <span class="span_ac_budget_commercial_liste"><%= raw helper_afficher_choix_pubprosp_ac @partie, @equipe %></span>
+        </span>
+    </div>
+    <div class="ac_prix">
+        <span class="span_ac_prix">
+            <b><%= t('action_commerciale_controller.action_commerciale_views.proposition_1_ac.prix') %></b>
+            <span class="span_ac_prix_liste"><%= raw helper_afficher_choix_prix_ac @partie, @equipe, 0, 0 %></span>
+        </span>
+    </div>
+    <div class="bouton_ac_1">
+        <%= submit_tag t('action_commerciale_controller.action_commerciale_views.proposition_1_ac.proposer'), :class => "bouton_ac" %>
+    </div>
+<% end %>
+
+<div class="button_retour">
+    <%= button_to t('action_commerciale_controller.action_commerciale_views.index_view.retour'), index_ac_partie_action_commerciale_index_path(@partie), :method => :get %>
+</div>

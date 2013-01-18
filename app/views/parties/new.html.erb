@@ -1,0 +1,37 @@
+<div class="div_parties">
+    <div class="div_liste">
+        <%= form_tag({:action => "create"}) do %>
+            <div class="div_element_liste">
+                <div class="div_element_liste_texte_court">
+                    <span class="span_element_liste_texte">
+                        <%= t('parties_controller.parties_views.new_view.nom_de_la_partie') %>
+                    </span>
+                </div>
+                <div class="div_element_liste_texte_moyen">
+                    <span class="span_element_liste_texte">
+                        <%= text_field_tag(:nom, t('parties_controller.parties_views.new_view.nom_par_defaut')) %>
+                    </span>
+                </div>
+            </div>
+            <div class="div_element_liste">
+                <div class="div_element_liste_texte_court">
+                    <span class="span_element_liste_texte">
+                        <%= t('parties_controller.parties_views.new_view.choix_du_scenario') %>
+                    </span>
+                </div>
+                <div class="div_element_liste_texte_moyen">
+                    <span class="span_element_liste_texte">
+                        <%= raw helper_rend_select_scenario @liste_scenario %>
+                    </span>
+                </div>
+            </div>
+            <div class="div_element_liste">
+                <div class="div_element_liste_texte_total">
+                    <span class="span_element_liste_texte">
+                        <%= submit_tag(t('parties_controller.parties_views.new_view.new')) %>
+                    </span>
+                </div>
+            </div>
+        <% end %>
+    </div>
+</div>
