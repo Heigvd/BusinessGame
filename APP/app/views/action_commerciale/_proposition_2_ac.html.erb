@@ -1,0 +1,57 @@
+    <div class="div_ac_2_texte">
+        <%= t('action_commerciale_controller.action_commerciale_views.proposition_2_ac.texte_offre') %>
+    </div>
+    <div class="div_ac_2_client">
+        <span class="span_ac_2_client">
+            <b><%= t('action_commerciale_controller.action_commerciale_views.proposition_2_ac.client') %>: 
+                <span class="span_ac_2_client_marche">
+                    <%= @action_commerciale.marche.marche_zone[0, 1].capitalize + @action_commerciale.marche.marche_clientele[0, 1].capitalize %>
+                </span>
+            </b>
+        </span>
+    </div>
+    <div class="div_ac_2_resultat">
+        <b>
+        <span class="span_ac_2_resultat_quantite"> <%= t('action_commerciale_controller.action_commerciale_views.proposition_2_ac.quantite') %>: </span>
+        <span class="span_ac_2_resultat_quantite_droite"><%= raw helper_ajouter_guillement_millier @action_commerciale.quantite %></span>
+        </b>
+        <span class="span_ac_2_resultat_prix">
+            <b><%= t('action_commerciale_controller.action_commerciale_views.proposition_2_ac.prix') %></b>
+            <span class="span_ac_2_resultat_prix_liste">
+                <%= t('action_commerciale_controller.action_commerciale_views.proposition_2_ac.prix_au_mille') %>:
+                <span class="span_ac_2_resultat_prix_droite"><%= raw helper_ajouter_guillement_millier @action_commerciale.prix_unitaire * 1000 %></span>
+                <br />
+                <%= t('action_commerciale_controller.action_commerciale_views.proposition_2_ac.prix_total') %>:
+                <span class="span_ac_2_resultat_prix_droite"><%= raw helper_ajouter_guillement_millier (@action_commerciale.prix_unitaire * @action_commerciale.quantite) %></span>
+            </span>
+        </span>
+        <span class="span_ac_2_resultat_conditions">
+            <b><%= t('action_commerciale_controller.action_commerciale_views.proposition_2_ac.conditions') %></b>
+            <span class="span_ac_2_resultat_prix_liste">
+                <%= t('action_commerciale_controller.action_commerciale_views.proposition_2_ac.date_livraison') %>:
+                <span class="span_ac_2_resultat_conditions_droite"><%= raw helper_afficher_an_trimestre_ac @partie, @action_commerciale.delai_de_livraison %></span>
+                <br />
+                <%= t('action_commerciale_controller.action_commerciale_views.proposition_2_ac.date_paiement') %>:
+                <span class="span_ac_2_resultat_conditions_droite"><%= raw helper_afficher_an_trimestre_ac @partie, (@action_commerciale.delai_de_paiement + @action_commerciale.delai_de_livraison) %></span>
+            </span>
+        </span>
+    </div>
+    <%# if @action_commerciale.quantite != 0 %>
+        <%= form_tag(accepter_ac_partie_action_commerciale_path(:partie_id => @partie.id, :id => @action_commerciale.id, :equipe => @equipe), :target => '_blank') do %>
+          <div class="bouton_ac_1">
+            <%= submit_tag t('action_commerciale_controller.action_commerciale_views.proposition_2_ac.accepter'), :class => "bouton_ac", :onClick => "setTimeout(function(){window.location = '#{index_ac_partie_action_commerciale_index_path(@partie)}'}" %>
+          </div>
+        <% end %>
+    <%# end %>
+
+    <%= form_tag(proposition_3_ac_partie_action_commerciale_path(:partie_id => @partie.id, :equipe => @equipe, :id => @action_commerciale.id), :remote => true) do %>
+    <div class="bouton_ac_2">
+        <%= submit_tag t('action_commerciale_controller.action_commerciale_views.proposition_2_ac.negocier'), :class => "bouton_ac" %>
+    </div>
+    <% end %>
+
+    <%= form_tag(refuser_ac_partie_action_commerciale_path(:partie_id => @partie.id, :id => @action_commerciale.id, :equipe => @equipe), :target => '_blank') do %>
+    <div class="bouton_ac_3">
+        <%= submit_tag t('action_commerciale_controller.action_commerciale_views.proposition_2_ac.refuser'), :class => "bouton_ac", :onClick => "setTimeout(function(){window.location = '#{index_ac_partie_action_commerciale_index_path(@partie)}'}"  %>
+    </div>
+    <% end %>
