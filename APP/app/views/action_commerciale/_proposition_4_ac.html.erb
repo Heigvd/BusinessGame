@@ -39,13 +39,13 @@
     <%# if @action_commerciale.quantite != 0 %>
         <%= form_tag(accepter_ac_partie_action_commerciale_path(:partie_id => @partie.id, :id => @action_commerciale.id, :equipe => @equipe), :target => '_blank') do %>
           <div class="bouton_ac_1">
-            <%= submit_tag t('action_commerciale_controller.action_commerciale_views.proposition_2_ac.accepter'), :class => "bouton_ac", :onClick => "window.location = '#{index_ac_partie_action_commerciale_index_path(@partie)}'" %>
+              <%= submit_tag t('action_commerciale_controller.action_commerciale_views.proposition_2_ac.accepter'), :class => "bouton_ac", :onClick => "setTimeout(function(){window.location = '#{index_ac_partie_action_commerciale_index_path(@partie)}'})" %>
           </div>
         <% end %>
     <%# end %>
 
     <%= form_tag(refuser_ac_partie_action_commerciale_path(:partie_id => @partie.id, :id => @action_commerciale.id, :equipe => @equipe), :target => '_blank') do %>
     <div class="bouton_ac_3">
-        <%= submit_tag t('action_commerciale_controller.action_commerciale_views.proposition_2_ac.refuser'), :class => "bouton_ac", :onClick => "window.location = '#{index_ac_partie_action_commerciale_index_path(@partie)}'"  %>
+        <%= submit_tag t('action_commerciale_controller.action_commerciale_views.proposition_2_ac.refuser'), :class => "bouton_ac", :onClick => "setTimeout(function(){window.location = '#{index_ac_partie_action_commerciale_index_path(@partie)}'})"  %>
     </div>
 <% end %>
