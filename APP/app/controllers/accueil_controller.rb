@@ -18,7 +18,7 @@ class AccueilController < ApplicationController
       flash[:error] = t('accueil_controller.messages.no_password')
     else
       # on verifie que le password soit correcte
-      if params[:password] == "koala"
+      if params[:password] == ENV["BG_ADMIN_PASSWORD"]
         estValide = true
         session["animateur"] = "1" # on cree une session, mais comme il n'existe qu'un animateur, on n'a rien a stocke
       else

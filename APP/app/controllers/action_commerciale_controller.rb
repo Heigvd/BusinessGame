@@ -178,7 +178,7 @@ class ActionCommercialeController < ApplicationController
       flash[:error] = t('accueil_controller.messages.no_password')
     else
     # on verifie que le password soit correcte
-      if params[:password] == "koala"
+      if params[:password] == ENV["BG_ADMIN_PASSWORD"]
         # tout est ok, on s'occupe des sessions et on redirige
         session["animateur"] = 1
         session["action_commerciale"] = nil

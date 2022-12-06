@@ -11,7 +11,7 @@ COPY APP /appdata/
 
 RUN bundle exec rake db:migrate
 
-
+ENV BG_ADMIN_PASSWORD=ChangeMe
 
 EXPOSE 80
 
